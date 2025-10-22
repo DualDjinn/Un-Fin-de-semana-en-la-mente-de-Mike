@@ -1,0 +1,199 @@
+[gd_scene load_steps=28 format=3 uid="uid://bhu7nf8tcpovt"]
+
+[ext_resource type="Script" path="res://Scripts/Enemigos/lobo_2.gd" id="1_gjml1"]
+[ext_resource type="Texture2D" uid="uid://d1dnijy7yat88" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Mob/Lobo/Lobo - Run.png" id="2_oui2f"]
+[ext_resource type="Script" path="res://Scripts/Enemigos/area_Lobo.gd" id="3_pta5a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t6sbj"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rost"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjgfw"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_syieh"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cn5f4"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(2048, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghfaa"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vbwv2"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gwsnw"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqkua"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qwj63"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(2048, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sd4c1"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2hke"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tmev"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nu753"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3kp7"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(2048, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mw41b"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axbwp"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm8c0"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s6327"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rd1q0"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(2048, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qe52i"]
+atlas = ExtResource("2_oui2f")
+region = Rect2(0, 2048, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ww1gy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t6sbj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6rost")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjgfw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_syieh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cn5f4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ghfaa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vbwv2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gwsnw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gqkua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qwj63")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sd4c1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2hke")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tmev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nu753")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3kp7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mw41b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axbwp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wm8c0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s6327")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rd1q0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qe52i")
+}],
+"loop": true,
+"name": &"Correr",
+"speed": 15.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kna3h"]
+size = Vector2(392, 196)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q7wfx"]
+size = Vector2(453, 227)
+
+[node name="Lobo2" type="CharacterBody2D" groups=["enemigo"]]
+script = ExtResource("1_gjml1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_ww1gy")
+animation = &"Correr"
+frame_progress = 0.99613
+
+[node name="piso" type="RayCast2D" parent="AnimatedSprite2D"]
+position = Vector2(-20.5, 43)
+target_position = Vector2(0.5, 128)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-15, 43)
+shape = SubResource("RectangleShape2D_kna3h")
+
+[node name="izquierda" type="RayCast2D" parent="CollisionShape2D"]
+target_position = Vector2(-196.5, 1)
+
+[node name="derecha" type="RayCast2D" parent="CollisionShape2D"]
+target_position = Vector2(201.5, -2)
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_pta5a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-19.5, 34.5)
+shape = SubResource("RectangleShape2D_q7wfx")
+
+[connection signal="area_entered" from="Area2D" to="Area2D" method="_on_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

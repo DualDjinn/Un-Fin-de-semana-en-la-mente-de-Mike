@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dyqxt0j0vwqww"
+path="res://.godot/imported/Select_GameOver2.ogg-5b50d09d12d532b3982f17e962799197.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/Select_GameOver2.ogg"
+dest_files=["res://.godot/imported/Select_GameOver2.ogg-5b50d09d12d532b3982f17e962799197.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

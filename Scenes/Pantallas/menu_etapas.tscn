@@ -1,0 +1,336 @@
+[gd_scene load_steps=16 format=3 uid="uid://2s54507h4l46"]
+
+[ext_resource type="Script" path="res://Scripts/Menu/menu_etapas.gd" id="1_8in3l"]
+[ext_resource type="Texture2D" uid="uid://bcgva0awm6lwj" path="res://Imagenes/MenuEtapa/ImagenEtapas.png" id="1_oag53"]
+[ext_resource type="AudioStream" uid="uid://dx7wwdyyajtdu" path="res://Sonido/Musica/MusicaMenu.ogg" id="3_0xii7"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa1.ogv" id="4_b3cmh"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa2.ogv" id="5_dthrs"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa3.ogv" id="6_p2je4"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa4.ogv" id="7_4ot0g"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa5.ogv" id="8_vlf6w"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa6.ogv" id="9_5ldr4"]
+[ext_resource type="AudioStream" uid="uid://jcw6bt18l84g" path="res://Sonido/Efectos de sonido/Aceptar.ogg" id="9_8s7bj"]
+[ext_resource type="AudioStream" uid="uid://fkv7oecrueab" path="res://Sonido/Efectos de sonido/Hover.ogg" id="10_fou42"]
+[ext_resource type="VideoStream" path="res://Imagenes/MenuEtapa/Preview_etapa7.ogv" id="10_un8bd"]
+[ext_resource type="FontFile" uid="uid://c1l10ffutjl54" path="res://Font/MinimalPixelFont.ttf" id="11_d4kmc"]
+[ext_resource type="VideoStream" path="res://Imagenes/Creditos/Creditos.ogv" id="11_s7xlu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_c5mvf"]
+font = ExtResource("11_d4kmc")
+font_size = 23
+font_color = Color(0.996078, 1, 1, 1)
+outline_size = 1
+shadow_size = 10
+
+[node name="Menu_Etapas" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8in3l")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -1.0
+offset_top = -20.0
+offset_right = 1279.0
+offset_bottom = 703.0
+scale = Vector2(0.39, 0.39)
+texture = ExtResource("1_oag53")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+offset_left = 30.0
+offset_top = 5.0
+offset_right = 894.0
+offset_bottom = 485.0
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("4_b3cmh")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa1" type="Button" parent="."]
+layout_mode = 1
+offset_left = 30.0
+offset_top = 5.0
+offset_right = 146.0
+offset_bottom = 66.0
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 28.0
+offset_top = 65.0
+offset_right = 147.0
+offset_bottom = 88.0
+text = "Descenso a la locura"
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer2" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -58.0
+offset_top = 5.0
+offset_right = 806.0
+offset_bottom = 485.0
+grow_horizontal = 2
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("5_dthrs")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa2" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -58.0
+offset_top = 5.0
+offset_right = 58.0
+offset_bottom = 66.0
+grow_horizontal = 2
+
+[node name="Label2" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 182.0
+offset_top = 65.0
+offset_right = 320.0
+offset_bottom = 96.0
+text = "Aullidos de persecucion"
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer3" type="VideoStreamPlayer" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -146.0
+offset_top = 5.0
+offset_right = 718.0
+offset_bottom = 485.0
+grow_horizontal = 0
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("6_p2je4")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa3" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -146.0
+offset_top = 5.0
+offset_right = -30.0
+offset_bottom = 66.0
+grow_horizontal = 0
+
+[node name="Label3" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 360.0
+offset_top = 65.0
+offset_right = 469.0
+offset_bottom = 96.0
+text = "Viene la oscuridad "
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer4" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 86.0
+offset_right = 894.0
+offset_bottom = 566.0
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("7_4ot0g")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa4" type="Button" parent="."]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 86.0
+offset_right = 146.0
+offset_bottom = 147.0
+
+[node name="Label4" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 25.0
+offset_top = 146.0
+offset_right = 157.0
+offset_bottom = 168.0
+text = "Habitaciones del panico "
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer5" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_left = 190.5
+offset_top = 86.0
+offset_right = 1054.5
+offset_bottom = 566.0
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("8_vlf6w")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa5" type="Button" parent="."]
+layout_mode = 0
+offset_left = 190.5
+offset_top = 86.0
+offset_right = 306.5
+offset_bottom = 147.0
+
+[node name="Label5" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 193.0
+offset_top = 146.0
+offset_right = 309.0
+offset_bottom = 168.0
+text = "Profundo en el pozo"
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer6" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 86.0
+offset_right = 1215.0
+offset_bottom = 566.0
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("9_5ldr4")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa6" type="Button" parent="."]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 86.0
+offset_right = 467.0
+offset_bottom = 147.0
+
+[node name="Label6" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 354.0
+offset_top = 146.0
+offset_right = 469.0
+offset_bottom = 168.0
+text = "Escape a la realidad"
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer7" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 169.0
+offset_right = 894.0
+offset_bottom = 649.0
+scale = Vector2(0.134, 0.126)
+stream = ExtResource("10_un8bd")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_etapa7" type="Button" parent="."]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 169.0
+offset_right = 146.0
+offset_bottom = 230.0
+
+[node name="Label7" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 35.0
+offset_top = 228.0
+offset_right = 138.0
+offset_bottom = 250.0
+text = "Ascenso a la paz"
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="VideoStreamPlayer8" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_left = 190.5
+offset_top = 169.0
+offset_right = 2110.5
+offset_bottom = 1257.0
+scale = Vector2(0.06, 0.055)
+stream = ExtResource("11_s7xlu")
+volume_db = -80.0
+autoplay = true
+loop = true
+
+[node name="Boton_creditos" type="Button" parent="."]
+layout_mode = 0
+offset_left = 190.5
+offset_top = 169.0
+offset_right = 306.5
+offset_bottom = 230.0
+
+[node name="Label8" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 178.0
+offset_top = 228.0
+offset_right = 326.0
+offset_bottom = 250.0
+text = "Creditos y Agradecimientos"
+label_settings = SubResource("LabelSettings_c5mvf")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 107.5
+offset_top = -78.0
+offset_right = 218.5
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Volver al 
+Menu"
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_0xii7")
+volume_db = -15.0
+autoplay = true
+parameters/looping = true
+
+[node name="Click" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_8s7bj")
+
+[node name="Hover" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_fou42")
+
+[connection signal="mouse_entered" from="Boton_etapa1" to="." method="_on_boton_etapa_1_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa1" to="." method="_on_boton_etapa_1_pressed"]
+[connection signal="mouse_entered" from="Boton_etapa2" to="." method="_on_boton_etapa_2_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa2" to="." method="_on_boton_etapa_2_pressed"]
+[connection signal="mouse_entered" from="Boton_etapa3" to="." method="_on_boton_etapa_3_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa3" to="." method="_on_boton_etapa_3_pressed"]
+[connection signal="mouse_entered" from="Boton_etapa4" to="." method="_on_boton_etapa_4_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa4" to="." method="_on_boton_etapa_4_pressed"]
+[connection signal="mouse_entered" from="Boton_etapa5" to="." method="_on_boton_etapa_5_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa5" to="." method="_on_boton_etapa_5_pressed"]
+[connection signal="mouse_entered" from="Boton_etapa6" to="." method="_on_boton_etapa_6_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa6" to="." method="_on_boton_etapa_6_pressed"]
+[connection signal="mouse_entered" from="Boton_etapa7" to="." method="_on_boton_etapa_7_mouse_entered"]
+[connection signal="pressed" from="Boton_etapa7" to="." method="_on_boton_etapa_7_pressed"]
+[connection signal="mouse_entered" from="Boton_creditos" to="." method="_on_boton_creditos_mouse_entered"]
+[connection signal="pressed" from="Boton_creditos" to="." method="_on_boton_creditos_pressed"]
+[connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

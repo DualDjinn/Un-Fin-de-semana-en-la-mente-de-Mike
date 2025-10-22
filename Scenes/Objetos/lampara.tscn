@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3 uid="uid://cm2frelg7vfmx"]
+
+[ext_resource type="Texture2D" uid="uid://btnpul7ytdi4c" path="res://Assets/Pueblo/lamp.png" id="1_vkjwc"]
+[ext_resource type="Texture2D" uid="uid://cp4bylskw3p1w" path="res://Assets/Legacy-Fantasy - High Forest 2.3/Assets/Tiles.png" id="2_twpjq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xdqdl"]
+atlas = ExtResource("2_twpjq")
+region = Rect2(243, 304, 9, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_es8oi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vkjwc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xdqdl")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_the8m"]
+offsets = PackedFloat32Array(0, 0.662722)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ykunt"]
+gradient = SubResource("Gradient_the8m")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[node name="Lampara" type="StaticBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_es8oi")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+texture_filter = 1
+position = Vector2(-4, -4)
+scale = Vector2(1.2, 1.2)
+color = Color(1, 0.561923, 0.355365, 1)
+energy = 2.0
+texture = SubResource("GradientTexture2D_ykunt")
+texture_scale = 1.2

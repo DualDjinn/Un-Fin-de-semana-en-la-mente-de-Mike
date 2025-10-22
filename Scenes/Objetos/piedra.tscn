@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://dh7nck0tor16f"]
+
+[ext_resource type="Texture2D" uid="uid://ckrqigdqp7uwb" path="res://Assets/Assets_Vincenzo/Cave_Items_Spritesheet.png" id="1_udqmm"]
+
+[node name="Piedra" type="RigidBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.666858, 0.510894, 0.356541, 1)
+position = Vector2(4.5, 4)
+scale = Vector2(1.64286, 1.8)
+texture = ExtResource("1_udqmm")

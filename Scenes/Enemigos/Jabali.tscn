@@ -1,0 +1,81 @@
+[gd_scene load_steps=11 format=3 uid="uid://objhjwx0vu2w"]
+
+[ext_resource type="Script" path="res://Scripts/Enemigos/jabali.gd" id="1_2ycjn"]
+[ext_resource type="Texture2D" uid="uid://dl5j0hqx3ufnj" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Mob/Boar/Run/Run-Sheet-White.png" id="2_c2m4g"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ls03y"]
+atlas = ExtResource("2_c2m4g")
+region = Rect2(0, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w48fx"]
+atlas = ExtResource("2_c2m4g")
+region = Rect2(48, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbann"]
+atlas = ExtResource("2_c2m4g")
+region = Rect2(96, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyjno"]
+atlas = ExtResource("2_c2m4g")
+region = Rect2(144, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ps3l8"]
+atlas = ExtResource("2_c2m4g")
+region = Rect2(192, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x08l4"]
+atlas = ExtResource("2_c2m4g")
+region = Rect2(240, 0, 48, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uovl3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ls03y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w48fx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbann")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nyjno")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ps3l8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x08l4")
+}],
+"loop": true,
+"name": &"Run",
+"speed": 15.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8p0up"]
+size = Vector2(24, 16)
+
+[node name="Jabali" type="CharacterBody2D" groups=["enemigo"]]
+script = ExtResource("1_2ycjn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.833333, 0.75)
+sprite_frames = SubResource("SpriteFrames_uovl3")
+animation = &"Run"
+frame_progress = 0.891765
+
+[node name="piso" type="RayCast2D" parent="AnimatedSprite2D"]
+position = Vector2(9.53674e-07, 0)
+target_position = Vector2(0, 30)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_8p0up")
+
+[node name="izquierda" type="RayCast2D" parent="."]
+target_position = Vector2(-20, 0)
+
+[node name="derecha" type="RayCast2D" parent="."]
+target_position = Vector2(20, 0)

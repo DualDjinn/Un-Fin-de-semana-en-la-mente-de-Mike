@@ -1,0 +1,11 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://brgvu7bvxas8d"]
+
+[ext_resource type="FontFile" uid="uid://c1l10ffutjl54" path="res://Font/MinimalPixelFont.ttf" id="1_8o75c"]
+
+[resource]
+default_font = ExtResource("1_8o75c")
+default_font_size = 40
+Button/constants/h_separation = 5
+Button/font_sizes/font_size = 40
+Button/fonts/font = ExtResource("1_8o75c")
+Button/styles/normal_mirrored = null

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dnrm3kfdearwo"
+path="res://.godot/imported/Lluvia.ogg-aa0455350edabd178eef31abe27442c6.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/Lluvia.ogg"
+dest_files=["res://.godot/imported/Lluvia.ogg-aa0455350edabd178eef31abe27442c6.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

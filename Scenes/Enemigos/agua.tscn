@@ -1,0 +1,731 @@
+[gd_scene load_steps=12 format=3 uid="uid://dq825ytu8wteo"]
+
+[ext_resource type="Script" path="res://Scripts/Enemigos/agua.gd" id="1_if1vi"]
+[ext_resource type="Texture2D" uid="uid://t3fkmkioi7sw" path="res://Assets/Assets_Vincenzo/water_b_5 frames2.png" id="2_d0h7r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ii7l"]
+size = Vector2(618, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e724c"]
+size = Vector2(616, 6)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0qv5"]
+atlas = ExtResource("2_d0h7r")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1uigb"]
+atlas = ExtResource("2_d0h7r")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41ryw"]
+atlas = ExtResource("2_d0h7r")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a77ws"]
+atlas = ExtResource("2_d0h7r")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kbhn"]
+atlas = ExtResource("2_d0h7r")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4uk6d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0qv5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1uigb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41ryw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a77ws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0kbhn")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hied0"]
+size = Vector2(619, 4)
+
+[node name="Agua" type="CharacterBody2D" groups=["enemigo"]]
+collision_mask = 2
+script = ExtResource("1_if1vi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+light_mask = 2
+visibility_layer = 2
+position = Vector2(1, 32)
+shape = SubResource("RectangleShape2D_6ii7l")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(0, 33)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_e724c")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="AguaElevada" type="Node2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-240, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D63" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-224, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D64" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-208, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D67" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-192, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D68" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-176, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D65" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-160, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D66" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-144, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D69" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-128, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D70" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-112, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D71" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-96, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D72" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-80, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D73" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-64, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D74" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-48, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D75" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-32, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D76" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-16, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D77" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(0, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D78" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(16, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D79" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(32, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D80" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(48, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D81" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(64, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D82" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(80, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D83" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(96, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D84" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(112, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D85" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(128, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D86" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(144, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D87" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(160, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D88" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(176, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D89" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(192, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D90" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(208, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D91" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(224, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D92" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(240, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D93" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(256, -1)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-240, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D94" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-224, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D95" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-208, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D96" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-192, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D97" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-176, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D98" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-160, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D99" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-144, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D100" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-128, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D101" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-112, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D102" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-96, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D103" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-80, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D104" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-64, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D105" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-48, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D106" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-32, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D107" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-16, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D108" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(0, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D109" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(16, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D110" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(32, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D111" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(48, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D112" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(64, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D113" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(80, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D114" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(96, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D115" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(112, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D116" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(128, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D117" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(144, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D118" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(160, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D119" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(176, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D120" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(192, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D121" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(208, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D122" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(224, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D123" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(240, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D124" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(256, 9)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-240, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D125" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-224, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D126" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-208, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D127" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-192, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D128" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-176, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D129" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-160, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D130" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-144, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D131" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-128, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D132" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-112, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D133" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-96, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D134" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-80, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D135" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-64, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D136" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-48, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D137" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-32, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D138" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-16, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D139" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(0, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D140" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(16, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D141" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(32, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D142" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(48, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D143" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(64, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D144" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(80, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D145" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(96, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D146" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(112, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D147" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(128, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D148" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(144, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D149" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(160, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D150" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(176, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D151" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(192, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D152" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(208, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D153" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(224, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D154" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(240, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-240, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D156" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-224, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D157" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-208, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D158" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-192, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D159" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-176, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D160" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-160, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D161" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-144, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D162" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-128, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D163" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-112, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D164" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-96, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D165" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-80, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D166" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-64, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D167" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-48, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D168" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-32, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D169" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(-16, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D170" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(0, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D171" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(16, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D172" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(32, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D173" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(48, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D174" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(64, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D175" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(80, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D176" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(96, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D177" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(112, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D178" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(128, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D179" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(144, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D180" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(160, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D181" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(176, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D182" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(192, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D183" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(208, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D184" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(224, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D185" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(240, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D155" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(256, 20)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AnimatedSprite2D186" type="AnimatedSprite2D" parent="AguaElevada"]
+z_index = 5
+position = Vector2(256, 30)
+sprite_frames = SubResource("SpriteFrames_4uk6d")
+
+[node name="AreaCheck" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaCheck"]
+position = Vector2(0.5, -23)
+shape = SubResource("RectangleShape2D_hied0")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="area_entered" from="AreaCheck" to="." method="_on_area_check_area_entered"]

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://k6grikcsn50x"]
+
+[ext_resource type="Script" path="res://Scripts/Objetos/puerta.gd" id="1_gim0a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s728t"]
+size = Vector2(64.5, 52)
+
+[node name="Puerta" type="Area2D"]
+script = ExtResource("1_gim0a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(94.75, 93)
+shape = SubResource("RectangleShape2D_s728t")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

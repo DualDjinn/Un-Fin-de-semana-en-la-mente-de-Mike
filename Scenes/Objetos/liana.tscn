@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://da414vtlwke0"]
+
+[ext_resource type="Script" path="res://Scripts/Objetos/Liana.gd" id="1_kjr40"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h5adv"]
+size = Vector2(4, 126.5)
+
+[node name="Liana" type="Area2D"]
+script = ExtResource("1_kjr40")
+
+[node name="LianaCollision" type="CollisionShape2D" parent="."]
+position = Vector2(-18, 68.75)
+shape = SubResource("RectangleShape2D_h5adv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

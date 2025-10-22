@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://fkv7oecrueab"
+path="res://.godot/imported/Hover.ogg-4721a43e08180cd7602a1ebbaa5390fb.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/Hover.ogg"
+dest_files=["res://.godot/imported/Hover.ogg-4721a43e08180cd7602a1ebbaa5390fb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

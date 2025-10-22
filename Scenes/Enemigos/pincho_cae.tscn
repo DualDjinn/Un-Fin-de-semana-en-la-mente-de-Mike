@@ -1,0 +1,40 @@
+[gd_scene load_steps=5 format=3 uid="uid://d67liw0wmb5l"]
+
+[ext_resource type="Script" path="res://Scripts/Enemigos/flecha.gd" id="1_jntas"]
+[ext_resource type="Texture2D" uid="uid://du0v2pvq6v0xe" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Assets/Spike.png" id="2_p3gqr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2fld0"]
+size = Vector2(6, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v33bv"]
+size = Vector2(50, 8)
+
+[node name="Flecha" type="Node2D" groups=["enemigo"]]
+script = ExtResource("1_jntas")
+
+[node name="Pincho" type="Area2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Pincho"]
+texture_filter = 1
+rotation = 3.14159
+texture = ExtResource("2_p3gqr")
+
+[node name="PinchoColision" type="CollisionShape2D" parent="Pincho"]
+position = Vector2(0, 4.5)
+shape = SubResource("RectangleShape2D_2fld0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+rotation = 3.14159
+texture = ExtResource("2_p3gqr")
+
+[node name="Marker2D" type="Marker2D" parent="Sprite2D"]
+
+[node name="Punta" type="Area2D" parent="."]
+
+[node name="Reinicio" type="CollisionShape2D" parent="Punta"]
+position = Vector2(0, 264)
+shape = SubResource("RectangleShape2D_v33bv")
+
+[connection signal="area_entered" from="Pincho" to="." method="_on_pincho_area_entered"]
+[connection signal="area_entered" from="Punta" to="." method="_on_punta_area_entered"]

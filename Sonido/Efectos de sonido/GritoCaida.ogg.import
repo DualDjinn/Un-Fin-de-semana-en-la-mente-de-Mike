@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b2v3es3go2ayx"
+path="res://.godot/imported/GritoCaida.ogg-1ad15dfe0fbc5546dd89514a9edc89d1.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/GritoCaida.ogg"
+dest_files=["res://.godot/imported/GritoCaida.ogg-1ad15dfe0fbc5546dd89514a9edc89d1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

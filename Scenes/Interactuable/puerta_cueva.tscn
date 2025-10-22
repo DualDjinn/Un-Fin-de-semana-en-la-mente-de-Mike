@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dtjv42jsbwqfb"]
+
+[ext_resource type="Script" path="res://Scripts/Interactuables/puerta_cueva.gd" id="1_hum82"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wef80"]
+size = Vector2(39, 38)
+
+[node name="PuertaCueva" type="Area2D"]
+script = ExtResource("1_hum82")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(9.5, 9)
+shape = SubResource("RectangleShape2D_wef80")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

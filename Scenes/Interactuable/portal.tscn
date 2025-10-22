@@ -1,0 +1,89 @@
+[gd_scene load_steps=13 format=3 uid="uid://db470lj0o1t2w"]
+
+[ext_resource type="Script" path="res://Scripts/Interactuables/portal.gd" id="1_118q1"]
+[ext_resource type="Texture2D" uid="uid://tq7rtevlx4b3" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Assets/Portal.png" id="1_u8lbk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qbhs"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(0, 0, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfyon"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(513, 0, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bpg7u"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(1026, 0, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2m726"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(1539, 0, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u17ta"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(0, 843, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgmql"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(513, 843, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_olbfb"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(1026, 843, 513, 843)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58m0e"]
+atlas = ExtResource("1_u8lbk")
+region = Rect2(1539, 843, 513, 843)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g8lub"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qbhs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfyon")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bpg7u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2m726")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u17ta")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgmql")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_olbfb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58m0e")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3t7sc"]
+radius = 24.0
+height = 138.0
+
+[node name="Portal" type="Node2D"]
+script = ExtResource("1_118q1")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D"]
+position = Vector2(1, 89)
+scale = Vector2(0.201754, 0.201754)
+sprite_frames = SubResource("SpriteFrames_g8lub")
+frame_progress = 0.316539
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, 89)
+shape = SubResource("CapsuleShape2D_3t7sc")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c2qht5brmlril"
+path="res://.godot/imported/SonidosCaida.ogg-71b2b855d46461bf958ffe88ff2962a6.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/SonidosCaida.ogg"
+dest_files=["res://.godot/imported/SonidosCaida.ogg-71b2b855d46461bf958ffe88ff2962a6.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

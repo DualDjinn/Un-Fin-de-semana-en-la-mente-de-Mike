@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ciib6ubdkoyyt"
+path="res://.godot/imported/Temblor.ogg-786d913475c2e402f08204fe25855950.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/Temblor.ogg"
+dest_files=["res://.godot/imported/Temblor.ogg-786d913475c2e402f08204fe25855950.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bmt2lo2f1hdub"
+path="res://.godot/imported/Wolf Howling Sound Effects.ogg-da3dbd9f440175196c94e53c556acdea.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/Wolf Howling Sound Effects.ogg"
+dest_files=["res://.godot/imported/Wolf Howling Sound Effects.ogg-da3dbd9f440175196c94e53c556acdea.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwmdrqv00tsoh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b36q3"]
+size = Vector2(239, 5)
+
+[node name="LianaLateralMike" type="Node2D" groups=["Interactuable"]]
+
+[node name="LianaLateral" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LianaLateral"]
+position = Vector2(119.5, 0)
+shape = SubResource("RectangleShape2D_b36q3")

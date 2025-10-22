@@ -1,0 +1,133 @@
+[gd_scene load_steps=12 format=3 uid="uid://cbtoxnkrr0hcj"]
+
+[ext_resource type="Script" path="res://Scripts/Menu/menu.gd" id="1_g3int"]
+[ext_resource type="Texture2D" uid="uid://bosrg83qsrguu" path="res://Imagenes/Menu/ImagenMenu.png" id="2_2ylpn"]
+[ext_resource type="AudioStream" uid="uid://dx7wwdyyajtdu" path="res://Sonido/Musica/MusicaMenu.ogg" id="2_sqwgj"]
+[ext_resource type="Texture2D" uid="uid://bvx5lmhivt0v2" path="res://Imagenes/Menu/Titulo.png" id="3_xcv28"]
+[ext_resource type="Texture2D" uid="uid://bbjtjweet0nwv" path="res://Assets/Assets_Vincenzo/GUI.png" id="4_6rbk6"]
+[ext_resource type="AudioStream" uid="uid://jcw6bt18l84g" path="res://Sonido/Efectos de sonido/Aceptar.ogg" id="5_fdhcw"]
+[ext_resource type="AudioStream" uid="uid://fkv7oecrueab" path="res://Sonido/Efectos de sonido/Hover.ogg" id="6_nrgck"]
+
+[sub_resource type="Theme" id="Theme_0bxbx"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yd3q4"]
+texture = ExtResource("4_6rbk6")
+texture_margin_bottom = 3.0
+region_rect = Rect2(145, 81, 46, 14)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o1d02"]
+texture = ExtResource("4_6rbk6")
+texture_margin_bottom = 3.0
+region_rect = Rect2(145, 81, 46, 14)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xaslu"]
+texture = ExtResource("4_6rbk6")
+texture_margin_bottom = 3.0
+region_rect = Rect2(145, 98, 46, 13)
+modulate_color = Color(0.637843, 0.637843, 0.637843, 1)
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g3int")
+
+[node name="Fondo" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -2.0
+offset_top = -8.0
+offset_right = 500.0
+offset_bottom = 273.0
+texture = ExtResource("2_2ylpn")
+expand_mode = 1
+
+[node name="Titulo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -72.5
+offset_top = 4.0
+offset_right = 73.5
+offset_bottom = 150.0
+grow_horizontal = 2
+texture = ExtResource("3_xcv28")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -49.5
+offset_top = -95.0
+offset_right = 52.5
+offset_bottom = 17.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Jugar" type="Button" parent="VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme = SubResource("Theme_0bxbx")
+theme_override_font_sizes/font_size = 12
+theme_override_styles/hover = SubResource("StyleBoxTexture_yd3q4")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_o1d02")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xaslu")
+text = "Jugar"
+
+[node name="Etapas" type="Button" parent="VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme = SubResource("Theme_0bxbx")
+theme_override_font_sizes/font_size = 12
+theme_override_styles/hover = SubResource("StyleBoxTexture_yd3q4")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_o1d02")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xaslu")
+text = "Etapas"
+
+[node name="Tutorial" type="Button" parent="VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme = SubResource("Theme_0bxbx")
+theme_override_font_sizes/font_size = 12
+theme_override_styles/hover = SubResource("StyleBoxTexture_yd3q4")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_o1d02")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xaslu")
+text = "Tutorial"
+
+[node name="Salir" type="Button" parent="VBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+theme = SubResource("Theme_0bxbx")
+theme_override_font_sizes/font_size = 12
+theme_override_styles/hover = SubResource("StyleBoxTexture_yd3q4")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_o1d02")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xaslu")
+text = "Salir"
+
+[node name="MusicaMenu" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_sqwgj")
+volume_db = -15.0
+autoplay = true
+
+[node name="Click" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_fdhcw")
+
+[node name="Hover" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_nrgck")
+
+[connection signal="mouse_entered" from="VBoxContainer/Jugar" to="." method="_on_jugar_mouse_entered"]
+[connection signal="pressed" from="VBoxContainer/Jugar" to="." method="_on_jugar_pressed"]
+[connection signal="mouse_entered" from="VBoxContainer/Etapas" to="." method="_on_etapas_mouse_entered"]
+[connection signal="pressed" from="VBoxContainer/Etapas" to="." method="_on_etapas_pressed"]
+[connection signal="mouse_entered" from="VBoxContainer/Tutorial" to="." method="_on_tutorial_mouse_entered"]
+[connection signal="pressed" from="VBoxContainer/Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="mouse_entered" from="VBoxContainer/Salir" to="." method="_on_salir_mouse_entered"]
+[connection signal="pressed" from="VBoxContainer/Salir" to="." method="_on_salir_pressed"]

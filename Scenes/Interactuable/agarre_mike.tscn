@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://cr7l0evyvvbta"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e8ko1"]
+size = Vector2(12, 38)
+
+[node name="AgarreMike" type="Node2D" groups=["Interactuable"]]
+
+[node name="AgarreMike" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AgarreMike"]
+position = Vector2(0, 19)
+shape = SubResource("RectangleShape2D_e8ko1")

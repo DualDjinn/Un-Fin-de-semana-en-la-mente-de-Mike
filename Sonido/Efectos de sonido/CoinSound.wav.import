@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cx67hm2wrbv40"
+path="res://.godot/imported/CoinSound.wav-6610baf5a103445a9f8480f7dba10504.sample"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/CoinSound.wav"
+dest_files=["res://.godot/imported/CoinSound.wav-6610baf5a103445a9f8480f7dba10504.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

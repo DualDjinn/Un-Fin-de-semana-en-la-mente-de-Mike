@@ -1,0 +1,95 @@
+[gd_scene load_steps=13 format=3 uid="uid://ch4i3s442y57c"]
+
+[ext_resource type="Texture2D" uid="uid://c7gjntgoijvgb" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Mob/Snail/walk-Sheet.png" id="1_4007x"]
+[ext_resource type="Script" path="res://Scripts/Enemigos/caracol.gd" id="1_mr8xe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kj0k"]
+atlas = ExtResource("1_4007x")
+region = Rect2(0, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbg43"]
+atlas = ExtResource("1_4007x")
+region = Rect2(48, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hdumv"]
+atlas = ExtResource("1_4007x")
+region = Rect2(96, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8sga8"]
+atlas = ExtResource("1_4007x")
+region = Rect2(144, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bl8eh"]
+atlas = ExtResource("1_4007x")
+region = Rect2(192, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujsvr"]
+atlas = ExtResource("1_4007x")
+region = Rect2(240, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxfsn"]
+atlas = ExtResource("1_4007x")
+region = Rect2(288, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_113tg"]
+atlas = ExtResource("1_4007x")
+region = Rect2(336, 0, 48, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dhsus"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kj0k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fbg43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hdumv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8sga8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bl8eh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujsvr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oxfsn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_113tg")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8p0up"]
+size = Vector2(24, 16)
+
+[node name="Caracol" type="CharacterBody2D" groups=["enemigo"]]
+script = ExtResource("1_mr8xe")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.833333, 0.75)
+sprite_frames = SubResource("SpriteFrames_dhsus")
+animation = &"walk"
+frame_progress = 0.180271
+
+[node name="piso" type="RayCast2D" parent="AnimatedSprite2D"]
+position = Vector2(9.53674e-07, 0)
+target_position = Vector2(0, 30)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_8p0up")
+
+[node name="izquierda" type="RayCast2D" parent="."]
+target_position = Vector2(-20, 0)
+
+[node name="derecha" type="RayCast2D" parent="."]
+target_position = Vector2(20, 0)

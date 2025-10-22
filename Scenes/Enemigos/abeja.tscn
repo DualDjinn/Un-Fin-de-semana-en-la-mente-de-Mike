@@ -1,0 +1,57 @@
+[gd_scene load_steps=9 format=3 uid="uid://dgui063qil5f0"]
+
+[ext_resource type="Script" path="res://Scripts/Enemigos/abeja.gd" id="1_7o6wa"]
+[ext_resource type="Texture2D" uid="uid://mdotmjipipew" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Mob/Small Bee/Fly/Fly-Sheet.png" id="2_fbs7p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xq6y0"]
+atlas = ExtResource("2_fbs7p")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ctmci"]
+atlas = ExtResource("2_fbs7p")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mreok"]
+atlas = ExtResource("2_fbs7p")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20ui0"]
+atlas = ExtResource("2_fbs7p")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wdi01"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xq6y0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ctmci")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mreok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_20ui0")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 11.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_taot3"]
+radius = 13.0384
+
+[node name="Abeja" type="CharacterBody2D" groups=["enemigo"]]
+script = ExtResource("1_7o6wa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_wdi01")
+animation = &"fly"
+frame = 3
+frame_progress = 0.83814
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, -1)
+shape = SubResource("CircleShape2D_taot3")

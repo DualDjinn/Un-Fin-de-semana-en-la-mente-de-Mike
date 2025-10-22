@@ -1,0 +1,106 @@
+[gd_scene load_steps=15 format=3 uid="uid://n76exapuxwxx"]
+
+[ext_resource type="Texture2D" uid="uid://dbacik41kl53u" path="res://Assets/Assets_Vincenzo/Skeleton_01_White_Walk.png" id="1_62rt1"]
+[ext_resource type="Script" path="res://Scripts/Enemigos/esqueleto.gd" id="1_qdq2f"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wl6h1"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_emuas"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddecv"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g83r4"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b50vx"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jtufk"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(480, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w1rwx"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(576, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6iee"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(672, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bl35"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(768, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_friwk"]
+atlas = ExtResource("1_62rt1")
+region = Rect2(864, 0, 96, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w2lvn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wl6h1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_emuas")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddecv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g83r4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b50vx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jtufk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w1rwx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6iee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0bl35")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_friwk")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o0ppp"]
+size = Vector2(19, 45)
+
+[node name="Esqueleto" type="CharacterBody2D" groups=["enemigo"]]
+script = ExtResource("1_qdq2f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_w2lvn")
+animation = &"walk"
+
+[node name="piso" type="RayCast2D" parent="AnimatedSprite2D"]
+position = Vector2(9.53674e-07, 0)
+target_position = Vector2(0, 30)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2.5, 9.5)
+shape = SubResource("RectangleShape2D_o0ppp")
+
+[node name="izquierda" type="RayCast2D" parent="."]
+target_position = Vector2(-20, 0)
+
+[node name="derecha" type="RayCast2D" parent="."]
+target_position = Vector2(20, 0)

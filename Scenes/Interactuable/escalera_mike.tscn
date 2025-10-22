@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvk2q3dhrmvtc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8u3hi"]
+size = Vector2(20, 100.5)
+
+[node name="EscaleraMike" type="Node2D" groups=["Interactuable"]]
+
+[node name="Escalera" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Escalera"]
+position = Vector2(0, 50.25)
+shape = SubResource("RectangleShape2D_8u3hi")
+
+[connection signal="area_entered" from="Escalera" to="." method="_on_area_2d_area_entered"]

@@ -1,0 +1,4945 @@
+[gd_scene load_steps=126 format=4 uid="uid://cg2tvrqdxa4i1"]
+
+[ext_resource type="Texture2D" uid="uid://bjv1ta5scoak8" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Character/Mickey Mike/mid air-Sheet.png" id="1_8g576"]
+[ext_resource type="AudioStream" uid="uid://bmt2lo2f1hdub" path="res://Sonido/Efectos de sonido/Wolf Howling Sound Effects.ogg" id="1_jhriw"]
+[ext_resource type="Script" path="res://Scripts/Cutscenes/encuentro_lobo.gd" id="1_mfh7x"]
+[ext_resource type="Texture2D" uid="uid://ckreere1budad" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Character/Mickey Mike/idle-Sheet.png" id="2_8is0p"]
+[ext_resource type="Texture2D" uid="uid://bwppy7linxtjq" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Character/Mickey Mike/jump.png" id="3_5hvuo"]
+[ext_resource type="Texture2D" uid="uid://coh6sycjc6t5i" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Character/Mickey Mike/run-Sheet.png" id="4_m73ky"]
+[ext_resource type="Texture2D" uid="uid://pfj60oro1xj" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Mob/Lobo/Lobo - idle.png" id="5_6f54v"]
+[ext_resource type="Texture2D" uid="uid://d1dnijy7yat88" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Mob/Lobo/Lobo - Run.png" id="6_t6evg"]
+[ext_resource type="Texture2D" uid="uid://cp4bylskw3p1w" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Assets/Tiles.png" id="7_6lcua"]
+[ext_resource type="AudioStream" uid="uid://cqieqna7xxdkk" path="res://Sonido/Efectos de sonido/Wolf-Steps.ogg" id="9_mgkus"]
+[ext_resource type="AudioStream" uid="uid://cjx5fven8s0jd" path="res://Sonido/Efectos de sonido/Wolf-Steps-2.ogg" id="10_2lo5t"]
+[ext_resource type="AudioStream" uid="uid://cxxgb22mj4tpb" path="res://Sonido/Musica/Musica Escena Lobo.ogg" id="11_w4lqp"]
+[ext_resource type="Texture2D" uid="uid://dkfkjy6v2ejlp" path="res://Assets/Assets_Vincenzo/GandalfHardcore FREE Platformer Assets/GandalfHardcore Platformer Assets v2.png" id="13_l8taa"]
+[ext_resource type="Texture2D" uid="uid://d4ir0bbhu42b7" path="res://Assets/Assets_Stefano/Legacy-Fantasy - High Forest 2.3/Assets/Tree-Assets.png" id="14_idrp5"]
+[ext_resource type="Texture2D" uid="uid://dke1q6i8r1w55" path="res://Assets/Assets_Vincenzo/Pixel Art Spruce Tree Pack/Small Pine Tree/GREEN/Small Pine Tree - GREEN - Spritesheet.png" id="14_n4p3p"]
+[ext_resource type="Texture2D" uid="uid://bef8mv47scgb7" path="res://Assets/Assets_Vincenzo/Taiga/Grassy_Mountains_Parallax_Background-vnitti/layers/sky.png" id="16_xpleq"]
+[ext_resource type="Texture2D" uid="uid://dmreedn15vgd" path="res://Assets/Assets_Vincenzo/Taiga/Grassy_Mountains_Parallax_Background-vnitti/layers/clouds_mid.png" id="17_wa3rc"]
+[ext_resource type="Texture2D" uid="uid://djmmxyua3jsrr" path="res://Assets/Assets_Vincenzo/Taiga/Grassy_Mountains_Parallax_Background-vnitti/layers/clouds_mid_t.png" id="18_r6557"]
+[ext_resource type="Texture2D" uid="uid://couvjbk3hdnfk" path="res://Assets/Assets_Vincenzo/Taiga/Grassy_Mountains_Parallax_Background-vnitti/layers/far_mountains.png" id="19_gemn6"]
+[ext_resource type="Texture2D" uid="uid://cadsdydfwlq18" path="res://Assets/Assets_Vincenzo/Taiga/Grassy_Mountains_Parallax_Background-vnitti/layers/grassy_mountains.png" id="20_2ygby"]
+[ext_resource type="Texture2D" uid="uid://l74g1gwxy6xd" path="res://Assets/Assets_Vincenzo/Taiga/Grassy_Mountains_Parallax_Background-vnitti/layers/hill.png" id="21_33ind"]
+
+[sub_resource type="Animation" id="Animation_3eom3"]
+resource_name = "Montaña Baja"
+length = 17.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 8.73333, 10.2333, 13.7333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(12, 220), Vector2(180, 220), Vector2(180, 220), Vector2(240, 220), Vector2(900, 220)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.5, 7.23333, 8.73333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"walk", &"idle", &"idle", &"walk"]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:flip_h")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(7.23333, 10.2333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../Lobo:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 6.23333, 6.73333, 10.7333, 13.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-50, 216), Vector2(-50, 216), Vector2(75, 216), Vector2(75, 216), Vector2(900, 216)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../Lobo:flip_h")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../Lobo:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 6.23333, 6.73333, 10.7333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [&"run", &"run", &"idle", &"run"]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("../Path2D/PathFollow2D/CameraEscena:zoom")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../Howl:playing")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(2),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("../Steps:playing")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(5.26667),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("../Steps2:playing")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(10.7333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("../Musica:playing")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("..")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(17),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"etapa2"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_fa4ns"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:flip_h")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(180, 220)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../Lobo:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-36, 216)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../Lobo:flip_h")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../Lobo:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"run"]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../Path2D/PathFollow2D/CameraEscena:zoom")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("../Howl:playing")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../Steps:playing")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("../Steps2:playing")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("../Musica:playing")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_m0c85"]
+_data = {
+"Montaña Baja": SubResource("Animation_3eom3"),
+"RESET": SubResource("Animation_fa4ns")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dykli"]
+atlas = ExtResource("1_8g576")
+region = Rect2(0, 0, 20, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0eir"]
+atlas = ExtResource("1_8g576")
+region = Rect2(20, 0, 20, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb00v"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(0, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6dvww"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(19, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t6ci4"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(38, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vsmp"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(57, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2wpt8"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(76, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_573t1"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(95, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21occ"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(114, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5p31b"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(133, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xapg4"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(152, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lek64"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(171, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ajsg0"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(190, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e5x1v"]
+atlas = ExtResource("2_8is0p")
+region = Rect2(209, 0, 19, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xpfmi"]
+atlas = ExtResource("3_5hvuo")
+region = Rect2(0, 0, 17, 34)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewhlj"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(0, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ml6jm"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(21, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_18awx"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(42, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5131"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(63, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqtbi"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(84, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61bv0"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(105, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2mubd"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(126, 0, 21, 33)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63r87"]
+atlas = ExtResource("4_m73ky")
+region = Rect2(147, 0, 21, 33)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iq88w"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dykli")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y0eir")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb00v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6dvww")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t6ci4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vsmp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2wpt8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_573t1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21occ")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5p31b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xapg4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lek64")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ajsg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e5x1v")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xpfmi")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewhlj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ml6jm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_18awx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5131")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oqtbi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61bv0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2mubd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_63r87")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b3xen"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxhft"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abqxc"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o5lfn"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dlkw"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4uoaf"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t8gm"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fagv0"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5eo0k"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8xvux"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2cjd"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25jg2"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g56rb"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0o15x"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_87dog"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_twp5m"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6a22q"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(0, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7kr70"]
+atlas = ExtResource("5_6f54v")
+region = Rect2(512, 2048, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ernvd"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tf464"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aapy0"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x1pju"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1536, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0dev7"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(2048, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ufcj"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(0, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyfxt"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(512, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m400s"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1024, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fkyp"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1536, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1na4"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(2048, 512, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chd1k"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(0, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pe4qb"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(512, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_skmdd"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1024, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jl7v4"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1536, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bwm30"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(2048, 1024, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slrub"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(0, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlb58"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(512, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r2inq"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1024, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u313h"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(1536, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rorft"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(2048, 1536, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ionlt"]
+atlas = ExtResource("6_t6evg")
+region = Rect2(0, 2048, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rh81p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b3xen")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sxhft")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abqxc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o5lfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dlkw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4uoaf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t8gm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fagv0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5eo0k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8xvux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2cjd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25jg2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g56rb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0o15x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_87dog")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_twp5m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6a22q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7kr70")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ernvd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tf464")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aapy0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x1pju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0dev7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ufcj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cyfxt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m400s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5fkyp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l1na4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_chd1k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pe4qb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_skmdd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jl7v4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bwm30")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slrub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlb58")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r2inq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u313h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rorft")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ionlt")
+}],
+"loop": true,
+"name": &"run",
+"speed": 13.0
+}]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s3upt"]
+texture = ExtResource("7_6lcua")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+21:0/0 = 0
+22:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+21:1/0 = 0
+22:1/0 = 0
+23:1/0 = 0
+24:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+22:2/0 = 0
+23:2/0 = 0
+24:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+22:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+22:4/0 = 0
+23:4/0 = 0
+24:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+22:5/0 = 0
+23:5/0 = 0
+24:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+19:6/0 = 0
+20:6/0 = 0
+21:6/0 = 0
+22:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+20:7/0 = 0
+21:7/0 = 0
+22:7/0 = 0
+23:7/0 = 0
+24:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+21:8/0 = 0
+22:8/0 = 0
+23:8/0 = 0
+24:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+21:9/0 = 0
+22:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+21:10/0 = 0
+22:10/0 = 0
+23:10/0 = 0
+24:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+17:11/0 = 0
+18:11/0 = 0
+19:11/0 = 0
+20:11/0 = 0
+21:11/0 = 0
+22:11/0 = 0
+23:11/0 = 0
+24:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+19:12/0 = 0
+20:12/0 = 0
+21:12/0 = 0
+22:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+17:13/0 = 0
+18:13/0 = 0
+19:13/0 = 0
+20:13/0 = 0
+21:13/0 = 0
+22:13/0 = 0
+23:13/0 = 0
+24:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+17:14/0 = 0
+18:14/0 = 0
+19:14/0 = 0
+20:14/0 = 0
+21:14/0 = 0
+22:14/0 = 0
+23:14/0 = 0
+24:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+18:15/0 = 0
+19:15/0 = 0
+20:15/0 = 0
+21:15/0 = 0
+22:15/0 = 0
+0:16/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+4:16/0 = 0
+5:16/0 = 0
+6:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+18:16/0 = 0
+19:16/0 = 0
+20:16/0 = 0
+21:16/0 = 0
+22:16/0 = 0
+0:17/0 = 0
+1:17/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+5:17/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+18:17/0 = 0
+19:17/0 = 0
+20:17/0 = 0
+21:17/0 = 0
+22:17/0 = 0
+0:18/0 = 0
+1:18/0 = 0
+2:18/0 = 0
+3:18/0 = 0
+4:18/0 = 0
+5:18/0 = 0
+6:18/0 = 0
+7:18/0 = 0
+8:18/0 = 0
+9:18/0 = 0
+15:18/0 = 0
+16:18/0 = 0
+17:18/0 = 0
+18:18/0 = 0
+19:18/0 = 0
+20:18/0 = 0
+21:18/0 = 0
+0:19/0 = 0
+1:19/0 = 0
+2:19/0 = 0
+3:19/0 = 0
+4:19/0 = 0
+5:19/0 = 0
+6:19/0 = 0
+7:19/0 = 0
+8:19/0 = 0
+9:19/0 = 0
+15:19/0 = 0
+16:19/0 = 0
+17:19/0 = 0
+18:19/0 = 0
+19:19/0 = 0
+20:19/0 = 0
+21:19/0 = 0
+22:19/0 = 0
+23:19/0 = 0
+24:19/0 = 0
+0:20/0 = 0
+1:20/0 = 0
+2:20/0 = 0
+3:20/0 = 0
+4:20/0 = 0
+5:20/0 = 0
+6:20/0 = 0
+7:20/0 = 0
+8:20/0 = 0
+9:20/0 = 0
+15:20/0 = 0
+16:20/0 = 0
+17:20/0 = 0
+18:20/0 = 0
+19:20/0 = 0
+20:20/0 = 0
+21:20/0 = 0
+22:20/0 = 0
+23:20/0 = 0
+24:20/0 = 0
+0:21/0 = 0
+1:21/0 = 0
+2:21/0 = 0
+3:21/0 = 0
+4:21/0 = 0
+5:21/0 = 0
+6:21/0 = 0
+7:21/0 = 0
+8:21/0 = 0
+9:21/0 = 0
+10:21/0 = 0
+11:21/0 = 0
+12:21/0 = 0
+13:21/0 = 0
+14:21/0 = 0
+15:21/0 = 0
+16:21/0 = 0
+17:21/0 = 0
+18:21/0 = 0
+19:21/0 = 0
+20:21/0 = 0
+0:22/0 = 0
+1:22/0 = 0
+2:22/0 = 0
+3:22/0 = 0
+4:22/0 = 0
+5:22/0 = 0
+6:22/0 = 0
+7:22/0 = 0
+8:22/0 = 0
+9:22/0 = 0
+10:22/0 = 0
+11:22/0 = 0
+12:22/0 = 0
+13:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+18:22/0 = 0
+19:22/0 = 0
+20:22/0 = 0
+21:22/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+19:23/0 = 0
+20:23/0 = 0
+21:23/0 = 0
+15:24/0 = 0
+16:24/0 = 0
+17:24/0 = 0
+18:24/0 = 0
+19:24/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_3hjma"]
+sources/0 = SubResource("TileSetAtlasSource_s3upt")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5rqas"]
+texture = ExtResource("7_6lcua")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+21:0/0 = 0
+22:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+21:1/0 = 0
+22:1/0 = 0
+23:1/0 = 0
+24:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+22:2/0 = 0
+23:2/0 = 0
+24:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+22:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+22:4/0 = 0
+23:4/0 = 0
+24:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+22:5/0 = 0
+23:5/0 = 0
+24:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+19:6/0 = 0
+20:6/0 = 0
+21:6/0 = 0
+22:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+20:7/0 = 0
+21:7/0 = 0
+22:7/0 = 0
+23:7/0 = 0
+24:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+21:8/0 = 0
+22:8/0 = 0
+23:8/0 = 0
+24:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+21:9/0 = 0
+22:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+21:10/0 = 0
+22:10/0 = 0
+23:10/0 = 0
+24:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+17:11/0 = 0
+18:11/0 = 0
+19:11/0 = 0
+20:11/0 = 0
+21:11/0 = 0
+22:11/0 = 0
+23:11/0 = 0
+24:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+19:12/0 = 0
+20:12/0 = 0
+21:12/0 = 0
+22:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+17:13/0 = 0
+18:13/0 = 0
+19:13/0 = 0
+20:13/0 = 0
+21:13/0 = 0
+22:13/0 = 0
+23:13/0 = 0
+24:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+17:14/0 = 0
+18:14/0 = 0
+19:14/0 = 0
+20:14/0 = 0
+21:14/0 = 0
+22:14/0 = 0
+23:14/0 = 0
+24:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+18:15/0 = 0
+19:15/0 = 0
+20:15/0 = 0
+21:15/0 = 0
+22:15/0 = 0
+0:16/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+4:16/0 = 0
+5:16/0 = 0
+6:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+18:16/0 = 0
+19:16/0 = 0
+20:16/0 = 0
+21:16/0 = 0
+22:16/0 = 0
+0:17/0 = 0
+1:17/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+5:17/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+18:17/0 = 0
+19:17/0 = 0
+20:17/0 = 0
+21:17/0 = 0
+22:17/0 = 0
+0:18/0 = 0
+1:18/0 = 0
+2:18/0 = 0
+3:18/0 = 0
+4:18/0 = 0
+5:18/0 = 0
+6:18/0 = 0
+7:18/0 = 0
+8:18/0 = 0
+9:18/0 = 0
+15:18/0 = 0
+16:18/0 = 0
+17:18/0 = 0
+18:18/0 = 0
+19:18/0 = 0
+20:18/0 = 0
+21:18/0 = 0
+0:19/0 = 0
+1:19/0 = 0
+2:19/0 = 0
+3:19/0 = 0
+4:19/0 = 0
+5:19/0 = 0
+6:19/0 = 0
+7:19/0 = 0
+8:19/0 = 0
+9:19/0 = 0
+15:19/0 = 0
+16:19/0 = 0
+17:19/0 = 0
+18:19/0 = 0
+19:19/0 = 0
+20:19/0 = 0
+21:19/0 = 0
+22:19/0 = 0
+23:19/0 = 0
+24:19/0 = 0
+0:20/0 = 0
+1:20/0 = 0
+2:20/0 = 0
+3:20/0 = 0
+4:20/0 = 0
+5:20/0 = 0
+6:20/0 = 0
+7:20/0 = 0
+8:20/0 = 0
+9:20/0 = 0
+15:20/0 = 0
+16:20/0 = 0
+17:20/0 = 0
+18:20/0 = 0
+19:20/0 = 0
+20:20/0 = 0
+21:20/0 = 0
+22:20/0 = 0
+23:20/0 = 0
+24:20/0 = 0
+0:21/0 = 0
+1:21/0 = 0
+2:21/0 = 0
+3:21/0 = 0
+4:21/0 = 0
+5:21/0 = 0
+6:21/0 = 0
+7:21/0 = 0
+8:21/0 = 0
+9:21/0 = 0
+10:21/0 = 0
+11:21/0 = 0
+12:21/0 = 0
+13:21/0 = 0
+14:21/0 = 0
+15:21/0 = 0
+16:21/0 = 0
+17:21/0 = 0
+18:21/0 = 0
+19:21/0 = 0
+20:21/0 = 0
+0:22/0 = 0
+1:22/0 = 0
+2:22/0 = 0
+3:22/0 = 0
+4:22/0 = 0
+5:22/0 = 0
+6:22/0 = 0
+7:22/0 = 0
+8:22/0 = 0
+9:22/0 = 0
+10:22/0 = 0
+11:22/0 = 0
+12:22/0 = 0
+13:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+18:22/0 = 0
+19:22/0 = 0
+20:22/0 = 0
+21:22/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+19:23/0 = 0
+20:23/0 = 0
+21:23/0 = 0
+15:24/0 = 0
+16:24/0 = 0
+17:24/0 = 0
+18:24/0 = 0
+19:24/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_vpqym"]
+sources/0 = SubResource("TileSetAtlasSource_5rqas")
+
+[sub_resource type="Curve2D" id="Curve2D_3yima"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 248, 124, 0, 0, 0, 0, 200, 124)
+}
+point_count = 2
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p7ynl"]
+texture = ExtResource("13_l8taa")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+24:0/0 = 0
+25:0/0 = 0
+26:0/0 = 0
+27:0/0 = 0
+28:0/0 = 0
+29:0/0 = 0
+36:0/0 = 0
+37:0/0 = 0
+38:0/0 = 0
+39:0/0 = 0
+40:0/0 = 0
+41:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+21:1/0 = 0
+24:1/0 = 0
+25:1/0 = 0
+26:1/0 = 0
+27:1/0 = 0
+28:1/0 = 0
+29:1/0 = 0
+36:1/0 = 0
+37:1/0 = 0
+38:1/0 = 0
+39:1/0 = 0
+40:1/0 = 0
+41:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+24:2/0 = 0
+25:2/0 = 0
+26:2/0 = 0
+27:2/0 = 0
+28:2/0 = 0
+29:2/0 = 0
+30:2/0 = 0
+31:2/0 = 0
+32:2/0 = 0
+33:2/0 = 0
+34:2/0 = 0
+35:2/0 = 0
+36:2/0 = 0
+37:2/0 = 0
+38:2/0 = 0
+39:2/0 = 0
+40:2/0 = 0
+41:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+22:3/0 = 0
+23:3/0 = 0
+24:3/0 = 0
+25:3/0 = 0
+26:3/0 = 0
+27:3/0 = 0
+28:3/0 = 0
+29:3/0 = 0
+30:3/0 = 0
+31:3/0 = 0
+34:3/0 = 0
+35:3/0 = 0
+36:3/0 = 0
+37:3/0 = 0
+38:3/0 = 0
+39:3/0 = 0
+40:3/0 = 0
+41:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+22:4/0 = 0
+23:4/0 = 0
+30:4/0 = 0
+31:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+22:5/0 = 0
+23:5/0 = 0
+29:5/0 = 0
+30:5/0 = 0
+31:5/0 = 0
+32:5/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+28:6/0 = 0
+29:6/0 = 0
+30:6/0 = 0
+31:6/0 = 0
+32:6/0 = 0
+33:6/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+20:7/0 = 0
+21:7/0 = 0
+22:7/0 = 0
+23:7/0 = 0
+27:7/0 = 0
+28:7/0 = 0
+29:7/0 = 0
+30:7/0 = 0
+31:7/0 = 0
+32:7/0 = 0
+33:7/0 = 0
+34:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+26:8/0 = 0
+27:8/0 = 0
+28:8/0 = 0
+32:8/0 = 0
+34:8/0 = 0
+35:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+21:9/0 = 0
+22:9/0 = 0
+23:9/0 = 0
+25:9/0 = 0
+26:9/0 = 0
+27:9/0 = 0
+32:9/0 = 0
+33:9/0 = 0
+34:9/0 = 0
+35:9/0 = 0
+36:9/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+26:10/0 = 0
+27:10/0 = 0
+28:10/0 = 0
+29:10/0 = 0
+30:10/0 = 0
+31:10/0 = 0
+32:10/0 = 0
+33:10/0 = 0
+34:10/0 = 0
+35:10/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+15:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+18:11/0 = 0
+19:11/0 = 0
+20:11/0 = 0
+21:11/0 = 0
+22:11/0 = 0
+23:11/0 = 0
+26:11/0 = 0
+27:11/0 = 0
+28:11/0 = 0
+29:11/0 = 0
+30:11/0 = 0
+31:11/0 = 0
+32:11/0 = 0
+33:11/0 = 0
+34:11/0 = 0
+35:11/0 = 0
+44:11/0 = 0
+45:11/0 = 0
+46:11/0 = 0
+47:11/0 = 0
+48:11/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+15:12/0 = 0
+21:12/0 = 0
+22:12/0 = 0
+26:12/0 = 0
+27:12/0 = 0
+28:12/0 = 0
+29:12/0 = 0
+32:12/0 = 0
+33:12/0 = 0
+34:12/0 = 0
+35:12/0 = 0
+42:12/0 = 0
+43:12/0 = 0
+44:12/0 = 0
+45:12/0 = 0
+46:12/0 = 0
+47:12/0 = 0
+48:12/0 = 0
+49:12/0 = 0
+50:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+13:13/0 = 0
+14:13/0 = 0
+15:13/0 = 0
+18:13/0 = 0
+19:13/0 = 0
+20:13/0 = 0
+21:13/0 = 0
+22:13/0 = 0
+23:13/0 = 0
+26:13/0 = 0
+27:13/0 = 0
+28:13/0 = 0
+29:13/0 = 0
+32:13/0 = 0
+33:13/0 = 0
+34:13/0 = 0
+35:13/0 = 0
+41:13/0 = 0
+42:13/0 = 0
+43:13/0 = 0
+44:13/0 = 0
+45:13/0 = 0
+46:13/0 = 0
+47:13/0 = 0
+48:13/0 = 0
+49:13/0 = 0
+50:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+14:14/0 = 0
+15:14/0 = 0
+17:14/0 = 0
+18:14/0 = 0
+19:14/0 = 0
+20:14/0 = 0
+21:14/0 = 0
+22:14/0 = 0
+23:14/0 = 0
+24:14/0 = 0
+26:14/0 = 0
+27:14/0 = 0
+28:14/0 = 0
+29:14/0 = 0
+34:14/0 = 0
+35:14/0 = 0
+41:14/0 = 0
+42:14/0 = 0
+43:14/0 = 0
+44:14/0 = 0
+45:14/0 = 0
+46:14/0 = 0
+47:14/0 = 0
+48:14/0 = 0
+49:14/0 = 0
+50:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+14:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+18:15/0 = 0
+19:15/0 = 0
+20:15/0 = 0
+21:15/0 = 0
+22:15/0 = 0
+23:15/0 = 0
+24:15/0 = 0
+25:15/0 = 0
+26:15/0 = 0
+27:15/0 = 0
+28:15/0 = 0
+29:15/0 = 0
+34:15/0 = 0
+35:15/0 = 0
+39:15/0 = 0
+40:15/0 = 0
+41:15/0 = 0
+42:15/0 = 0
+43:15/0 = 0
+44:15/0 = 0
+45:15/0 = 0
+46:15/0 = 0
+47:15/0 = 0
+48:15/0 = 0
+49:15/0 = 0
+50:15/0 = 0
+51:15/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+3:16/0 = 0
+4:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+12:16/0 = 0
+13:16/0 = 0
+14:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+20:16/0 = 0
+21:16/0 = 0
+24:16/0 = 0
+25:16/0 = 0
+26:16/0 = 0
+27:16/0 = 0
+28:16/0 = 0
+29:16/0 = 0
+34:16/0 = 0
+35:16/0 = 0
+38:16/0 = 0
+39:16/0 = 0
+40:16/0 = 0
+41:16/0 = 0
+42:16/0 = 0
+43:16/0 = 0
+44:16/0 = 0
+45:16/0 = 0
+46:16/0 = 0
+47:16/0 = 0
+48:16/0 = 0
+49:16/0 = 0
+50:16/0 = 0
+51:16/0 = 0
+52:16/0 = 0
+53:16/0 = 0
+1:17/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+7:17/0 = 0
+8:17/0 = 0
+9:17/0 = 0
+10:17/0 = 0
+12:17/0 = 0
+13:17/0 = 0
+14:17/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+20:17/0 = 0
+21:17/0 = 0
+24:17/0 = 0
+25:17/0 = 0
+26:17/0 = 0
+27:17/0 = 0
+28:17/0 = 0
+29:17/0 = 0
+34:17/0 = 0
+35:17/0 = 0
+38:17/0 = 0
+39:17/0 = 0
+40:17/0 = 0
+41:17/0 = 0
+42:17/0 = 0
+43:17/0 = 0
+44:17/0 = 0
+45:17/0 = 0
+46:17/0 = 0
+47:17/0 = 0
+48:17/0 = 0
+49:17/0 = 0
+50:17/0 = 0
+51:17/0 = 0
+52:17/0 = 0
+53:17/0 = 0
+1:18/0 = 0
+2:18/0 = 0
+3:18/0 = 0
+4:18/0 = 0
+7:18/0 = 0
+8:18/0 = 0
+9:18/0 = 0
+10:18/0 = 0
+12:18/0 = 0
+13:18/0 = 0
+14:18/0 = 0
+15:18/0 = 0
+16:18/0 = 0
+17:18/0 = 0
+18:18/0 = 0
+19:18/0 = 0
+20:18/0 = 0
+21:18/0 = 0
+22:18/0 = 0
+23:18/0 = 0
+24:18/0 = 0
+25:18/0 = 0
+39:18/0 = 0
+40:18/0 = 0
+41:18/0 = 0
+42:18/0 = 0
+43:18/0 = 0
+44:18/0 = 0
+45:18/0 = 0
+46:18/0 = 0
+47:18/0 = 0
+48:18/0 = 0
+49:18/0 = 0
+50:18/0 = 0
+51:18/0 = 0
+52:18/0 = 0
+53:18/0 = 0
+1:19/0 = 0
+2:19/0 = 0
+3:19/0 = 0
+4:19/0 = 0
+7:19/0 = 0
+8:19/0 = 0
+9:19/0 = 0
+10:19/0 = 0
+12:19/0 = 0
+13:19/0 = 0
+14:19/0 = 0
+15:19/0 = 0
+17:19/0 = 0
+18:19/0 = 0
+19:19/0 = 0
+20:19/0 = 0
+21:19/0 = 0
+22:19/0 = 0
+23:19/0 = 0
+24:19/0 = 0
+41:19/0 = 0
+42:19/0 = 0
+43:19/0 = 0
+44:19/0 = 0
+45:19/0 = 0
+46:19/0 = 0
+47:19/0 = 0
+48:19/0 = 0
+49:19/0 = 0
+50:19/0 = 0
+51:19/0 = 0
+52:19/0 = 0
+53:19/0 = 0
+0:20/0 = 0
+1:20/0 = 0
+2:20/0 = 0
+3:20/0 = 0
+4:20/0 = 0
+5:20/0 = 0
+6:20/0 = 0
+7:20/0 = 0
+8:20/0 = 0
+9:20/0 = 0
+10:20/0 = 0
+11:20/0 = 0
+24:20/0 = 0
+25:20/0 = 0
+26:20/0 = 0
+29:20/0 = 0
+31:20/0 = 0
+32:20/0 = 0
+44:20/0 = 0
+45:20/0 = 0
+46:20/0 = 0
+49:20/0 = 0
+50:20/0 = 0
+0:21/0 = 0
+1:21/0 = 0
+2:21/0 = 0
+3:21/0 = 0
+4:21/0 = 0
+5:21/0 = 0
+6:21/0 = 0
+7:21/0 = 0
+8:21/0 = 0
+9:21/0 = 0
+10:21/0 = 0
+11:21/0 = 0
+14:21/0 = 0
+15:21/0 = 0
+16:21/0 = 0
+20:21/0 = 0
+21:21/0 = 0
+22:21/0 = 0
+24:21/0 = 0
+25:21/0 = 0
+26:21/0 = 0
+27:21/0 = 0
+28:21/0 = 0
+29:21/0 = 0
+30:21/0 = 0
+31:21/0 = 0
+32:21/0 = 0
+33:21/0 = 0
+44:21/0 = 0
+45:21/0 = 0
+46:21/0 = 0
+0:22/0 = 0
+1:22/0 = 0
+2:22/0 = 0
+3:22/0 = 0
+4:22/0 = 0
+5:22/0 = 0
+6:22/0 = 0
+7:22/0 = 0
+8:22/0 = 0
+9:22/0 = 0
+10:22/0 = 0
+11:22/0 = 0
+13:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+19:22/0 = 0
+20:22/0 = 0
+21:22/0 = 0
+22:22/0 = 0
+23:22/0 = 0
+24:22/0 = 0
+25:22/0 = 0
+26:22/0 = 0
+27:22/0 = 0
+28:22/0 = 0
+29:22/0 = 0
+30:22/0 = 0
+31:22/0 = 0
+32:22/0 = 0
+33:22/0 = 0
+44:22/0 = 0
+45:22/0 = 0
+46:22/0 = 0
+2:23/0 = 0
+3:23/0 = 0
+8:23/0 = 0
+9:23/0 = 0
+12:23/0 = 0
+13:23/0 = 0
+14:23/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+19:23/0 = 0
+20:23/0 = 0
+21:23/0 = 0
+22:23/0 = 0
+23:23/0 = 0
+24:23/0 = 0
+25:23/0 = 0
+26:23/0 = 0
+27:23/0 = 0
+28:23/0 = 0
+29:23/0 = 0
+31:23/0 = 0
+32:23/0 = 0
+44:23/0 = 0
+45:23/0 = 0
+46:23/0 = 0
+47:23/0 = 0
+2:24/0 = 0
+3:24/0 = 0
+4:24/0 = 0
+5:24/0 = 0
+6:24/0 = 0
+7:24/0 = 0
+12:24/0 = 0
+13:24/0 = 0
+14:24/0 = 0
+15:24/0 = 0
+18:24/0 = 0
+19:24/0 = 0
+22:24/0 = 0
+23:24/0 = 0
+28:24/0 = 0
+29:24/0 = 0
+30:24/0 = 0
+31:24/0 = 0
+32:24/0 = 0
+33:24/0 = 0
+0:25/0 = 0
+1:25/0 = 0
+2:25/0 = 0
+3:25/0 = 0
+4:25/0 = 0
+5:25/0 = 0
+6:25/0 = 0
+7:25/0 = 0
+8:25/0 = 0
+9:25/0 = 0
+10:25/0 = 0
+11:25/0 = 0
+12:25/0 = 0
+13:25/0 = 0
+14:25/0 = 0
+15:25/0 = 0
+16:25/0 = 0
+17:25/0 = 0
+18:25/0 = 0
+19:25/0 = 0
+20:25/0 = 0
+21:25/0 = 0
+22:25/0 = 0
+23:25/0 = 0
+24:25/0 = 0
+25:25/0 = 0
+44:25/0 = 0
+45:25/0 = 0
+46:25/0 = 0
+47:25/0 = 0
+48:25/0 = 0
+16:26/0 = 0
+17:26/0 = 0
+18:26/0 = 0
+19:26/0 = 0
+27:26/0 = 0
+28:26/0 = 0
+29:26/0 = 0
+30:26/0 = 0
+31:26/0 = 0
+32:26/0 = 0
+33:26/0 = 0
+34:26/0 = 0
+42:26/0 = 0
+43:26/0 = 0
+44:26/0 = 0
+45:26/0 = 0
+46:26/0 = 0
+47:26/0 = 0
+48:26/0 = 0
+49:26/0 = 0
+50:26/0 = 0
+1:27/0 = 0
+2:27/0 = 0
+3:27/0 = 0
+4:27/0 = 0
+7:27/0 = 0
+8:27/0 = 0
+9:27/0 = 0
+10:27/0 = 0
+16:27/0 = 0
+17:27/0 = 0
+18:27/0 = 0
+19:27/0 = 0
+20:27/0 = 0
+21:27/0 = 0
+22:27/0 = 0
+23:27/0 = 0
+24:27/0 = 0
+25:27/0 = 0
+27:27/0 = 0
+28:27/0 = 0
+29:27/0 = 0
+30:27/0 = 0
+31:27/0 = 0
+32:27/0 = 0
+33:27/0 = 0
+34:27/0 = 0
+41:27/0 = 0
+42:27/0 = 0
+43:27/0 = 0
+44:27/0 = 0
+45:27/0 = 0
+46:27/0 = 0
+47:27/0 = 0
+48:27/0 = 0
+49:27/0 = 0
+50:27/0 = 0
+0:28/0 = 0
+1:28/0 = 0
+2:28/0 = 0
+3:28/0 = 0
+4:28/0 = 0
+5:28/0 = 0
+6:28/0 = 0
+7:28/0 = 0
+8:28/0 = 0
+9:28/0 = 0
+10:28/0 = 0
+11:28/0 = 0
+13:28/0 = 0
+14:28/0 = 0
+16:28/0 = 0
+17:28/0 = 0
+18:28/0 = 0
+19:28/0 = 0
+27:28/0 = 0
+34:28/0 = 0
+41:28/0 = 0
+42:28/0 = 0
+43:28/0 = 0
+44:28/0 = 0
+45:28/0 = 0
+46:28/0 = 0
+47:28/0 = 0
+48:28/0 = 0
+49:28/0 = 0
+50:28/0 = 0
+0:29/0 = 0
+1:29/0 = 0
+2:29/0 = 0
+3:29/0 = 0
+4:29/0 = 0
+5:29/0 = 0
+6:29/0 = 0
+7:29/0 = 0
+8:29/0 = 0
+9:29/0 = 0
+10:29/0 = 0
+11:29/0 = 0
+12:29/0 = 0
+13:29/0 = 0
+14:29/0 = 0
+15:29/0 = 0
+16:29/0 = 0
+17:29/0 = 0
+18:29/0 = 0
+19:29/0 = 0
+20:29/0 = 0
+21:29/0 = 0
+22:29/0 = 0
+23:29/0 = 0
+24:29/0 = 0
+25:29/0 = 0
+27:29/0 = 0
+34:29/0 = 0
+39:29/0 = 0
+40:29/0 = 0
+41:29/0 = 0
+42:29/0 = 0
+43:29/0 = 0
+44:29/0 = 0
+45:29/0 = 0
+46:29/0 = 0
+47:29/0 = 0
+48:29/0 = 0
+49:29/0 = 0
+50:29/0 = 0
+51:29/0 = 0
+2:30/0 = 0
+3:30/0 = 0
+4:30/0 = 0
+5:30/0 = 0
+12:30/0 = 0
+13:30/0 = 0
+14:30/0 = 0
+15:30/0 = 0
+16:30/0 = 0
+17:30/0 = 0
+18:30/0 = 0
+19:30/0 = 0
+20:30/0 = 0
+21:30/0 = 0
+30:30/0 = 0
+31:30/0 = 0
+32:30/0 = 0
+33:30/0 = 0
+34:30/0 = 0
+35:30/0 = 0
+38:30/0 = 0
+39:30/0 = 0
+40:30/0 = 0
+41:30/0 = 0
+42:30/0 = 0
+43:30/0 = 0
+44:30/0 = 0
+45:30/0 = 0
+46:30/0 = 0
+47:30/0 = 0
+48:30/0 = 0
+49:30/0 = 0
+50:30/0 = 0
+51:30/0 = 0
+52:30/0 = 0
+53:30/0 = 0
+0:31/0 = 0
+1:31/0 = 0
+2:31/0 = 0
+3:31/0 = 0
+4:31/0 = 0
+5:31/0 = 0
+6:31/0 = 0
+7:31/0 = 0
+8:31/0 = 0
+9:31/0 = 0
+10:31/0 = 0
+11:31/0 = 0
+12:31/0 = 0
+13:31/0 = 0
+14:31/0 = 0
+15:31/0 = 0
+16:31/0 = 0
+17:31/0 = 0
+18:31/0 = 0
+19:31/0 = 0
+20:31/0 = 0
+21:31/0 = 0
+22:31/0 = 0
+23:31/0 = 0
+24:31/0 = 0
+25:31/0 = 0
+26:31/0 = 0
+27:31/0 = 0
+28:31/0 = 0
+29:31/0 = 0
+30:31/0 = 0
+31:31/0 = 0
+32:31/0 = 0
+33:31/0 = 0
+34:31/0 = 0
+35:31/0 = 0
+38:31/0 = 0
+39:31/0 = 0
+40:31/0 = 0
+41:31/0 = 0
+42:31/0 = 0
+43:31/0 = 0
+44:31/0 = 0
+45:31/0 = 0
+46:31/0 = 0
+47:31/0 = 0
+48:31/0 = 0
+49:31/0 = 0
+50:31/0 = 0
+51:31/0 = 0
+52:31/0 = 0
+53:31/0 = 0
+0:32/0 = 0
+1:32/0 = 0
+2:32/0 = 0
+3:32/0 = 0
+4:32/0 = 0
+5:32/0 = 0
+6:32/0 = 0
+7:32/0 = 0
+8:32/0 = 0
+9:32/0 = 0
+10:32/0 = 0
+11:32/0 = 0
+12:32/0 = 0
+13:32/0 = 0
+14:32/0 = 0
+15:32/0 = 0
+16:32/0 = 0
+17:32/0 = 0
+18:32/0 = 0
+19:32/0 = 0
+20:32/0 = 0
+30:32/0 = 0
+31:32/0 = 0
+34:32/0 = 0
+35:32/0 = 0
+39:32/0 = 0
+40:32/0 = 0
+41:32/0 = 0
+42:32/0 = 0
+43:32/0 = 0
+44:32/0 = 0
+45:32/0 = 0
+46:32/0 = 0
+47:32/0 = 0
+48:32/0 = 0
+49:32/0 = 0
+50:32/0 = 0
+51:32/0 = 0
+52:32/0 = 0
+53:32/0 = 0
+0:33/0 = 0
+1:33/0 = 0
+2:33/0 = 0
+3:33/0 = 0
+4:33/0 = 0
+5:33/0 = 0
+6:33/0 = 0
+7:33/0 = 0
+8:33/0 = 0
+9:33/0 = 0
+10:33/0 = 0
+11:33/0 = 0
+12:33/0 = 0
+13:33/0 = 0
+14:33/0 = 0
+15:33/0 = 0
+16:33/0 = 0
+17:33/0 = 0
+18:33/0 = 0
+19:33/0 = 0
+20:33/0 = 0
+21:33/0 = 0
+26:33/0 = 0
+27:33/0 = 0
+28:33/0 = 0
+30:33/0 = 0
+31:33/0 = 0
+34:33/0 = 0
+35:33/0 = 0
+41:33/0 = 0
+42:33/0 = 0
+43:33/0 = 0
+44:33/0 = 0
+45:33/0 = 0
+46:33/0 = 0
+47:33/0 = 0
+48:33/0 = 0
+49:33/0 = 0
+50:33/0 = 0
+51:33/0 = 0
+52:33/0 = 0
+53:33/0 = 0
+0:34/0 = 0
+1:34/0 = 0
+2:34/0 = 0
+3:34/0 = 0
+4:34/0 = 0
+5:34/0 = 0
+6:34/0 = 0
+7:34/0 = 0
+10:34/0 = 0
+11:34/0 = 0
+12:34/0 = 0
+13:34/0 = 0
+16:34/0 = 0
+17:34/0 = 0
+18:34/0 = 0
+19:34/0 = 0
+20:34/0 = 0
+21:34/0 = 0
+25:34/0 = 0
+26:34/0 = 0
+27:34/0 = 0
+28:34/0 = 0
+29:34/0 = 0
+30:34/0 = 0
+31:34/0 = 0
+32:34/0 = 0
+33:34/0 = 0
+34:34/0 = 0
+35:34/0 = 0
+44:34/0 = 0
+45:34/0 = 0
+46:34/0 = 0
+49:34/0 = 0
+50:34/0 = 0
+0:35/0 = 0
+1:35/0 = 0
+2:35/0 = 0
+3:35/0 = 0
+4:35/0 = 0
+5:35/0 = 0
+6:35/0 = 0
+7:35/0 = 0
+10:35/0 = 0
+11:35/0 = 0
+12:35/0 = 0
+13:35/0 = 0
+16:35/0 = 0
+17:35/0 = 0
+18:35/0 = 0
+19:35/0 = 0
+20:35/0 = 0
+21:35/0 = 0
+22:35/0 = 0
+23:35/0 = 0
+24:35/0 = 0
+25:35/0 = 0
+26:35/0 = 0
+27:35/0 = 0
+28:35/0 = 0
+29:35/0 = 0
+30:35/0 = 0
+31:35/0 = 0
+32:35/0 = 0
+33:35/0 = 0
+34:35/0 = 0
+35:35/0 = 0
+44:35/0 = 0
+45:35/0 = 0
+46:35/0 = 0
+0:36/0 = 0
+1:36/0 = 0
+2:36/0 = 0
+3:36/0 = 0
+4:36/0 = 0
+5:36/0 = 0
+6:36/0 = 0
+7:36/0 = 0
+8:36/0 = 0
+9:36/0 = 0
+10:36/0 = 0
+11:36/0 = 0
+12:36/0 = 0
+13:36/0 = 0
+14:36/0 = 0
+15:36/0 = 0
+16:36/0 = 0
+17:36/0 = 0
+20:36/0 = 0
+21:36/0 = 0
+22:36/0 = 0
+23:36/0 = 0
+26:36/0 = 0
+27:36/0 = 0
+28:36/0 = 0
+44:36/0 = 0
+45:36/0 = 0
+46:36/0 = 0
+0:37/0 = 0
+1:37/0 = 0
+2:37/0 = 0
+3:37/0 = 0
+4:37/0 = 0
+5:37/0 = 0
+6:37/0 = 0
+7:37/0 = 0
+8:37/0 = 0
+9:37/0 = 0
+10:37/0 = 0
+11:37/0 = 0
+12:37/0 = 0
+13:37/0 = 0
+14:37/0 = 0
+15:37/0 = 0
+16:37/0 = 0
+17:37/0 = 0
+20:37/0 = 0
+21:37/0 = 0
+22:37/0 = 0
+23:37/0 = 0
+24:37/0 = 0
+25:37/0 = 0
+26:37/0 = 0
+27:37/0 = 0
+28:37/0 = 0
+29:37/0 = 0
+44:37/0 = 0
+45:37/0 = 0
+46:37/0 = 0
+47:37/0 = 0
+2:38/0 = 0
+3:38/0 = 0
+4:38/0 = 0
+5:38/0 = 0
+8:38/0 = 0
+9:38/0 = 0
+10:38/0 = 0
+11:38/0 = 0
+12:38/0 = 0
+13:38/0 = 0
+14:38/0 = 0
+15:38/0 = 0
+16:38/0 = 0
+17:38/0 = 0
+2:39/0 = 0
+3:39/0 = 0
+4:39/0 = 0
+5:39/0 = 0
+8:39/0 = 0
+9:39/0 = 0
+10:39/0 = 0
+11:39/0 = 0
+12:39/0 = 0
+13:39/0 = 0
+14:39/0 = 0
+15:39/0 = 0
+16:39/0 = 0
+17:39/0 = 0
+18:39/0 = 0
+19:39/0 = 0
+20:39/0 = 0
+21:39/0 = 0
+22:39/0 = 0
+23:39/0 = 0
+24:39/0 = 0
+25:39/0 = 0
+26:39/0 = 0
+27:39/0 = 0
+44:39/0 = 0
+45:39/0 = 0
+46:39/0 = 0
+47:39/0 = 0
+48:39/0 = 0
+0:40/0 = 0
+1:40/0 = 0
+2:40/0 = 0
+3:40/0 = 0
+4:40/0 = 0
+5:40/0 = 0
+6:40/0 = 0
+7:40/0 = 0
+8:40/0 = 0
+9:40/0 = 0
+10:40/0 = 0
+11:40/0 = 0
+12:40/0 = 0
+13:40/0 = 0
+14:40/0 = 0
+15:40/0 = 0
+16:40/0 = 0
+17:40/0 = 0
+42:40/0 = 0
+43:40/0 = 0
+44:40/0 = 0
+45:40/0 = 0
+46:40/0 = 0
+47:40/0 = 0
+48:40/0 = 0
+49:40/0 = 0
+50:40/0 = 0
+0:41/0 = 0
+1:41/0 = 0
+2:41/0 = 0
+3:41/0 = 0
+4:41/0 = 0
+5:41/0 = 0
+6:41/0 = 0
+7:41/0 = 0
+8:41/0 = 0
+9:41/0 = 0
+10:41/0 = 0
+11:41/0 = 0
+12:41/0 = 0
+13:41/0 = 0
+18:41/0 = 0
+19:41/0 = 0
+20:41/0 = 0
+21:41/0 = 0
+22:41/0 = 0
+23:41/0 = 0
+41:41/0 = 0
+42:41/0 = 0
+43:41/0 = 0
+44:41/0 = 0
+45:41/0 = 0
+46:41/0 = 0
+47:41/0 = 0
+48:41/0 = 0
+49:41/0 = 0
+50:41/0 = 0
+2:42/0 = 0
+3:42/0 = 0
+4:42/0 = 0
+5:42/0 = 0
+8:42/0 = 0
+9:42/0 = 0
+10:42/0 = 0
+11:42/0 = 0
+12:42/0 = 0
+13:42/0 = 0
+14:42/0 = 0
+15:42/0 = 0
+16:42/0 = 0
+17:42/0 = 0
+41:42/0 = 0
+42:42/0 = 0
+43:42/0 = 0
+44:42/0 = 0
+45:42/0 = 0
+46:42/0 = 0
+47:42/0 = 0
+48:42/0 = 0
+49:42/0 = 0
+50:42/0 = 0
+2:43/0 = 0
+3:43/0 = 0
+4:43/0 = 0
+5:43/0 = 0
+8:43/0 = 0
+9:43/0 = 0
+10:43/0 = 0
+11:43/0 = 0
+12:43/0 = 0
+13:43/0 = 0
+14:43/0 = 0
+15:43/0 = 0
+16:43/0 = 0
+17:43/0 = 0
+18:43/0 = 0
+19:43/0 = 0
+20:43/0 = 0
+21:43/0 = 0
+22:43/0 = 0
+23:43/0 = 0
+39:43/0 = 0
+40:43/0 = 0
+41:43/0 = 0
+42:43/0 = 0
+43:43/0 = 0
+44:43/0 = 0
+45:43/0 = 0
+46:43/0 = 0
+47:43/0 = 0
+48:43/0 = 0
+49:43/0 = 0
+50:43/0 = 0
+51:43/0 = 0
+2:44/0 = 0
+3:44/0 = 0
+4:44/0 = 0
+5:44/0 = 0
+6:44/0 = 0
+7:44/0 = 0
+8:44/0 = 0
+9:44/0 = 0
+10:44/0 = 0
+11:44/0 = 0
+12:44/0 = 0
+13:44/0 = 0
+21:44/0 = 0
+22:44/0 = 0
+38:44/0 = 0
+39:44/0 = 0
+40:44/0 = 0
+41:44/0 = 0
+42:44/0 = 0
+43:44/0 = 0
+44:44/0 = 0
+45:44/0 = 0
+46:44/0 = 0
+47:44/0 = 0
+48:44/0 = 0
+49:44/0 = 0
+50:44/0 = 0
+51:44/0 = 0
+52:44/0 = 0
+53:44/0 = 0
+0:45/0 = 0
+1:45/0 = 0
+2:45/0 = 0
+3:45/0 = 0
+4:45/0 = 0
+5:45/0 = 0
+6:45/0 = 0
+7:45/0 = 0
+8:45/0 = 0
+9:45/0 = 0
+10:45/0 = 0
+11:45/0 = 0
+12:45/0 = 0
+13:45/0 = 0
+18:45/0 = 0
+19:45/0 = 0
+20:45/0 = 0
+21:45/0 = 0
+22:45/0 = 0
+23:45/0 = 0
+38:45/0 = 0
+39:45/0 = 0
+40:45/0 = 0
+41:45/0 = 0
+42:45/0 = 0
+43:45/0 = 0
+44:45/0 = 0
+45:45/0 = 0
+46:45/0 = 0
+47:45/0 = 0
+48:45/0 = 0
+49:45/0 = 0
+50:45/0 = 0
+51:45/0 = 0
+52:45/0 = 0
+53:45/0 = 0
+0:46/0 = 0
+1:46/0 = 0
+2:46/0 = 0
+3:46/0 = 0
+4:46/0 = 0
+5:46/0 = 0
+6:46/0 = 0
+7:46/0 = 0
+8:46/0 = 0
+9:46/0 = 0
+10:46/0 = 0
+11:46/0 = 0
+12:46/0 = 0
+13:46/0 = 0
+39:46/0 = 0
+40:46/0 = 0
+41:46/0 = 0
+42:46/0 = 0
+43:46/0 = 0
+44:46/0 = 0
+45:46/0 = 0
+46:46/0 = 0
+47:46/0 = 0
+48:46/0 = 0
+49:46/0 = 0
+50:46/0 = 0
+51:46/0 = 0
+52:46/0 = 0
+53:46/0 = 0
+0:47/0 = 0
+1:47/0 = 0
+2:47/0 = 0
+3:47/0 = 0
+4:47/0 = 0
+5:47/0 = 0
+6:47/0 = 0
+7:47/0 = 0
+8:47/0 = 0
+9:47/0 = 0
+10:47/0 = 0
+11:47/0 = 0
+12:47/0 = 0
+13:47/0 = 0
+41:47/0 = 0
+42:47/0 = 0
+43:47/0 = 0
+44:47/0 = 0
+45:47/0 = 0
+46:47/0 = 0
+47:47/0 = 0
+48:47/0 = 0
+49:47/0 = 0
+50:47/0 = 0
+51:47/0 = 0
+52:47/0 = 0
+53:47/0 = 0
+1:48/0 = 0
+2:48/0 = 0
+3:48/0 = 0
+4:48/0 = 0
+7:48/0 = 0
+8:48/0 = 0
+9:48/0 = 0
+10:48/0 = 0
+12:48/0 = 0
+13:48/0 = 0
+44:48/0 = 0
+45:48/0 = 0
+46:48/0 = 0
+49:48/0 = 0
+50:48/0 = 0
+1:49/0 = 0
+2:49/0 = 0
+3:49/0 = 0
+4:49/0 = 0
+7:49/0 = 0
+8:49/0 = 0
+9:49/0 = 0
+10:49/0 = 0
+12:49/0 = 0
+13:49/0 = 0
+44:49/0 = 0
+45:49/0 = 0
+46:49/0 = 0
+1:50/0 = 0
+2:50/0 = 0
+3:50/0 = 0
+4:50/0 = 0
+7:50/0 = 0
+8:50/0 = 0
+9:50/0 = 0
+10:50/0 = 0
+12:50/0 = 0
+13:50/0 = 0
+44:50/0 = 0
+45:50/0 = 0
+46:50/0 = 0
+1:51/0 = 0
+2:51/0 = 0
+3:51/0 = 0
+4:51/0 = 0
+7:51/0 = 0
+8:51/0 = 0
+9:51/0 = 0
+10:51/0 = 0
+12:51/0 = 0
+13:51/0 = 0
+44:51/0 = 0
+45:51/0 = 0
+46:51/0 = 0
+47:51/0 = 0
+0:52/0 = 0
+1:52/0 = 0
+2:52/0 = 0
+3:52/0 = 0
+4:52/0 = 0
+5:52/0 = 0
+6:52/0 = 0
+7:52/0 = 0
+8:52/0 = 0
+9:52/0 = 0
+10:52/0 = 0
+11:52/0 = 0
+0:53/0 = 0
+1:53/0 = 0
+2:53/0 = 0
+3:53/0 = 0
+4:53/0 = 0
+5:53/0 = 0
+6:53/0 = 0
+7:53/0 = 0
+8:53/0 = 0
+9:53/0 = 0
+10:53/0 = 0
+11:53/0 = 0
+44:53/0 = 0
+45:53/0 = 0
+46:53/0 = 0
+47:53/0 = 0
+48:53/0 = 0
+0:54/0 = 0
+1:54/0 = 0
+2:54/0 = 0
+3:54/0 = 0
+4:54/0 = 0
+5:54/0 = 0
+6:54/0 = 0
+7:54/0 = 0
+8:54/0 = 0
+9:54/0 = 0
+10:54/0 = 0
+11:54/0 = 0
+42:54/0 = 0
+43:54/0 = 0
+44:54/0 = 0
+45:54/0 = 0
+46:54/0 = 0
+47:54/0 = 0
+48:54/0 = 0
+49:54/0 = 0
+50:54/0 = 0
+2:55/0 = 0
+3:55/0 = 0
+8:55/0 = 0
+9:55/0 = 0
+41:55/0 = 0
+42:55/0 = 0
+43:55/0 = 0
+44:55/0 = 0
+45:55/0 = 0
+46:55/0 = 0
+47:55/0 = 0
+48:55/0 = 0
+49:55/0 = 0
+50:55/0 = 0
+0:56/0 = 0
+1:56/0 = 0
+2:56/0 = 0
+3:56/0 = 0
+4:56/0 = 0
+5:56/0 = 0
+6:56/0 = 0
+7:56/0 = 0
+8:56/0 = 0
+9:56/0 = 0
+10:56/0 = 0
+11:56/0 = 0
+12:56/0 = 0
+13:56/0 = 0
+14:56/0 = 0
+15:56/0 = 0
+16:56/0 = 0
+17:56/0 = 0
+18:56/0 = 0
+19:56/0 = 0
+20:56/0 = 0
+30:56/0 = 0
+31:56/0 = 0
+34:56/0 = 0
+35:56/0 = 0
+41:56/0 = 0
+42:56/0 = 0
+43:56/0 = 0
+44:56/0 = 0
+45:56/0 = 0
+46:56/0 = 0
+47:56/0 = 0
+48:56/0 = 0
+49:56/0 = 0
+50:56/0 = 0
+0:57/0 = 0
+1:57/0 = 0
+2:57/0 = 0
+3:57/0 = 0
+4:57/0 = 0
+5:57/0 = 0
+6:57/0 = 0
+7:57/0 = 0
+8:57/0 = 0
+9:57/0 = 0
+10:57/0 = 0
+11:57/0 = 0
+12:57/0 = 0
+13:57/0 = 0
+14:57/0 = 0
+15:57/0 = 0
+16:57/0 = 0
+17:57/0 = 0
+18:57/0 = 0
+19:57/0 = 0
+20:57/0 = 0
+21:57/0 = 0
+26:57/0 = 0
+27:57/0 = 0
+28:57/0 = 0
+30:57/0 = 0
+31:57/0 = 0
+34:57/0 = 0
+35:57/0 = 0
+39:57/0 = 0
+40:57/0 = 0
+41:57/0 = 0
+42:57/0 = 0
+43:57/0 = 0
+44:57/0 = 0
+45:57/0 = 0
+46:57/0 = 0
+47:57/0 = 0
+48:57/0 = 0
+49:57/0 = 0
+50:57/0 = 0
+51:57/0 = 0
+0:58/0 = 0
+1:58/0 = 0
+2:58/0 = 0
+3:58/0 = 0
+4:58/0 = 0
+5:58/0 = 0
+6:58/0 = 0
+7:58/0 = 0
+10:58/0 = 0
+11:58/0 = 0
+12:58/0 = 0
+13:58/0 = 0
+16:58/0 = 0
+17:58/0 = 0
+18:58/0 = 0
+19:58/0 = 0
+20:58/0 = 0
+21:58/0 = 0
+25:58/0 = 0
+26:58/0 = 0
+27:58/0 = 0
+28:58/0 = 0
+29:58/0 = 0
+30:58/0 = 0
+31:58/0 = 0
+32:58/0 = 0
+33:58/0 = 0
+34:58/0 = 0
+35:58/0 = 0
+38:58/0 = 0
+39:58/0 = 0
+40:58/0 = 0
+41:58/0 = 0
+42:58/0 = 0
+43:58/0 = 0
+44:58/0 = 0
+45:58/0 = 0
+46:58/0 = 0
+47:58/0 = 0
+48:58/0 = 0
+49:58/0 = 0
+50:58/0 = 0
+51:58/0 = 0
+52:58/0 = 0
+53:58/0 = 0
+0:59/0 = 0
+1:59/0 = 0
+2:59/0 = 0
+3:59/0 = 0
+4:59/0 = 0
+5:59/0 = 0
+6:59/0 = 0
+7:59/0 = 0
+10:59/0 = 0
+11:59/0 = 0
+12:59/0 = 0
+13:59/0 = 0
+16:59/0 = 0
+17:59/0 = 0
+18:59/0 = 0
+19:59/0 = 0
+20:59/0 = 0
+21:59/0 = 0
+22:59/0 = 0
+23:59/0 = 0
+24:59/0 = 0
+25:59/0 = 0
+26:59/0 = 0
+27:59/0 = 0
+28:59/0 = 0
+29:59/0 = 0
+30:59/0 = 0
+31:59/0 = 0
+32:59/0 = 0
+33:59/0 = 0
+34:59/0 = 0
+35:59/0 = 0
+38:59/0 = 0
+39:59/0 = 0
+40:59/0 = 0
+41:59/0 = 0
+42:59/0 = 0
+43:59/0 = 0
+44:59/0 = 0
+45:59/0 = 0
+46:59/0 = 0
+47:59/0 = 0
+48:59/0 = 0
+49:59/0 = 0
+50:59/0 = 0
+51:59/0 = 0
+52:59/0 = 0
+53:59/0 = 0
+0:60/0 = 0
+1:60/0 = 0
+2:60/0 = 0
+3:60/0 = 0
+4:60/0 = 0
+5:60/0 = 0
+6:60/0 = 0
+7:60/0 = 0
+8:60/0 = 0
+9:60/0 = 0
+10:60/0 = 0
+11:60/0 = 0
+12:60/0 = 0
+13:60/0 = 0
+14:60/0 = 0
+15:60/0 = 0
+16:60/0 = 0
+17:60/0 = 0
+20:60/0 = 0
+21:60/0 = 0
+22:60/0 = 0
+23:60/0 = 0
+26:60/0 = 0
+27:60/0 = 0
+28:60/0 = 0
+39:60/0 = 0
+40:60/0 = 0
+41:60/0 = 0
+42:60/0 = 0
+43:60/0 = 0
+44:60/0 = 0
+45:60/0 = 0
+46:60/0 = 0
+47:60/0 = 0
+48:60/0 = 0
+49:60/0 = 0
+50:60/0 = 0
+51:60/0 = 0
+52:60/0 = 0
+53:60/0 = 0
+0:61/0 = 0
+1:61/0 = 0
+2:61/0 = 0
+3:61/0 = 0
+4:61/0 = 0
+5:61/0 = 0
+6:61/0 = 0
+7:61/0 = 0
+8:61/0 = 0
+9:61/0 = 0
+10:61/0 = 0
+11:61/0 = 0
+12:61/0 = 0
+13:61/0 = 0
+14:61/0 = 0
+15:61/0 = 0
+16:61/0 = 0
+17:61/0 = 0
+20:61/0 = 0
+21:61/0 = 0
+22:61/0 = 0
+23:61/0 = 0
+24:61/0 = 0
+25:61/0 = 0
+26:61/0 = 0
+27:61/0 = 0
+28:61/0 = 0
+29:61/0 = 0
+41:61/0 = 0
+42:61/0 = 0
+43:61/0 = 0
+44:61/0 = 0
+45:61/0 = 0
+46:61/0 = 0
+47:61/0 = 0
+48:61/0 = 0
+49:61/0 = 0
+50:61/0 = 0
+51:61/0 = 0
+52:61/0 = 0
+53:61/0 = 0
+2:62/0 = 0
+3:62/0 = 0
+4:62/0 = 0
+5:62/0 = 0
+8:62/0 = 0
+9:62/0 = 0
+10:62/0 = 0
+11:62/0 = 0
+12:62/0 = 0
+13:62/0 = 0
+14:62/0 = 0
+15:62/0 = 0
+16:62/0 = 0
+17:62/0 = 0
+44:62/0 = 0
+45:62/0 = 0
+46:62/0 = 0
+49:62/0 = 0
+50:62/0 = 0
+2:63/0 = 0
+3:63/0 = 0
+4:63/0 = 0
+5:63/0 = 0
+8:63/0 = 0
+9:63/0 = 0
+10:63/0 = 0
+11:63/0 = 0
+12:63/0 = 0
+13:63/0 = 0
+14:63/0 = 0
+15:63/0 = 0
+16:63/0 = 0
+17:63/0 = 0
+18:63/0 = 0
+19:63/0 = 0
+20:63/0 = 0
+21:63/0 = 0
+22:63/0 = 0
+23:63/0 = 0
+24:63/0 = 0
+25:63/0 = 0
+26:63/0 = 0
+27:63/0 = 0
+44:63/0 = 0
+45:63/0 = 0
+46:63/0 = 0
+0:64/0 = 0
+1:64/0 = 0
+2:64/0 = 0
+3:64/0 = 0
+4:64/0 = 0
+5:64/0 = 0
+6:64/0 = 0
+7:64/0 = 0
+8:64/0 = 0
+9:64/0 = 0
+10:64/0 = 0
+11:64/0 = 0
+12:64/0 = 0
+13:64/0 = 0
+14:64/0 = 0
+15:64/0 = 0
+16:64/0 = 0
+17:64/0 = 0
+44:64/0 = 0
+45:64/0 = 0
+46:64/0 = 0
+0:65/0 = 0
+1:65/0 = 0
+2:65/0 = 0
+3:65/0 = 0
+4:65/0 = 0
+5:65/0 = 0
+6:65/0 = 0
+7:65/0 = 0
+8:65/0 = 0
+9:65/0 = 0
+10:65/0 = 0
+11:65/0 = 0
+12:65/0 = 0
+13:65/0 = 0
+18:65/0 = 0
+19:65/0 = 0
+20:65/0 = 0
+21:65/0 = 0
+22:65/0 = 0
+23:65/0 = 0
+44:65/0 = 0
+45:65/0 = 0
+46:65/0 = 0
+47:65/0 = 0
+2:66/0 = 0
+3:66/0 = 0
+4:66/0 = 0
+5:66/0 = 0
+8:66/0 = 0
+9:66/0 = 0
+10:66/0 = 0
+11:66/0 = 0
+12:66/0 = 0
+13:66/0 = 0
+14:66/0 = 0
+15:66/0 = 0
+16:66/0 = 0
+17:66/0 = 0
+2:67/0 = 0
+3:67/0 = 0
+4:67/0 = 0
+5:67/0 = 0
+8:67/0 = 0
+9:67/0 = 0
+10:67/0 = 0
+11:67/0 = 0
+12:67/0 = 0
+13:67/0 = 0
+14:67/0 = 0
+15:67/0 = 0
+16:67/0 = 0
+17:67/0 = 0
+18:67/0 = 0
+19:67/0 = 0
+20:67/0 = 0
+21:67/0 = 0
+22:67/0 = 0
+23:67/0 = 0
+4:68/0 = 0
+5:68/0 = 0
+6:68/0 = 0
+7:68/0 = 0
+8:68/0 = 0
+9:68/0 = 0
+10:68/0 = 0
+11:68/0 = 0
+12:68/0 = 0
+13:68/0 = 0
+21:68/0 = 0
+22:68/0 = 0
+0:69/0 = 0
+1:69/0 = 0
+4:69/0 = 0
+5:69/0 = 0
+6:69/0 = 0
+7:69/0 = 0
+8:69/0 = 0
+9:69/0 = 0
+10:69/0 = 0
+11:69/0 = 0
+12:69/0 = 0
+13:69/0 = 0
+18:69/0 = 0
+19:69/0 = 0
+20:69/0 = 0
+21:69/0 = 0
+22:69/0 = 0
+23:69/0 = 0
+0:70/0 = 0
+1:70/0 = 0
+4:70/0 = 0
+5:70/0 = 0
+6:70/0 = 0
+7:70/0 = 0
+8:70/0 = 0
+9:70/0 = 0
+10:70/0 = 0
+11:70/0 = 0
+12:70/0 = 0
+13:70/0 = 0
+0:71/0 = 0
+1:71/0 = 0
+4:71/0 = 0
+5:71/0 = 0
+6:71/0 = 0
+7:71/0 = 0
+8:71/0 = 0
+9:71/0 = 0
+10:71/0 = 0
+11:71/0 = 0
+12:71/0 = 0
+13:71/0 = 0
+7:72/0 = 0
+8:72/0 = 0
+9:72/0 = 0
+10:72/0 = 0
+12:72/0 = 0
+13:72/0 = 0
+7:73/0 = 0
+8:73/0 = 0
+9:73/0 = 0
+10:73/0 = 0
+12:73/0 = 0
+13:73/0 = 0
+7:74/0 = 0
+8:74/0 = 0
+9:74/0 = 0
+10:74/0 = 0
+12:74/0 = 0
+13:74/0 = 0
+7:75/0 = 0
+8:75/0 = 0
+9:75/0 = 0
+10:75/0 = 0
+12:75/0 = 0
+13:75/0 = 0
+6:76/0 = 0
+7:76/0 = 0
+8:76/0 = 0
+9:76/0 = 0
+10:76/0 = 0
+11:76/0 = 0
+6:77/0 = 0
+7:77/0 = 0
+8:77/0 = 0
+9:77/0 = 0
+10:77/0 = 0
+11:77/0 = 0
+6:78/0 = 0
+7:78/0 = 0
+8:78/0 = 0
+9:78/0 = 0
+10:78/0 = 0
+11:78/0 = 0
+8:79/0 = 0
+9:79/0 = 0
+15:28/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h1xtr"]
+texture = ExtResource("14_idrp5")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+20:7/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+15:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+18:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+15:12/0 = 0
+16:12/0 = 0
+17:12/0 = 0
+18:12/0 = 0
+13:13/0 = 0
+14:13/0 = 0
+15:13/0 = 0
+16:13/0 = 0
+17:13/0 = 0
+18:13/0 = 0
+19:13/0 = 0
+20:13/0 = 0
+13:14/0 = 0
+14:14/0 = 0
+15:14/0 = 0
+16:14/0 = 0
+17:14/0 = 0
+18:14/0 = 0
+19:14/0 = 0
+20:14/0 = 0
+13:15/0 = 0
+14:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+18:15/0 = 0
+19:15/0 = 0
+20:15/0 = 0
+13:16/0 = 0
+14:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+18:16/0 = 0
+19:16/0 = 0
+20:16/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+18:17/0 = 0
+15:18/0 = 0
+16:18/0 = 0
+17:18/0 = 0
+18:18/0 = 0
+13:19/0 = 0
+14:19/0 = 0
+15:19/0 = 0
+16:19/0 = 0
+17:19/0 = 0
+18:19/0 = 0
+19:19/0 = 0
+20:19/0 = 0
+13:20/0 = 0
+14:20/0 = 0
+15:20/0 = 0
+16:20/0 = 0
+17:20/0 = 0
+18:20/0 = 0
+19:20/0 = 0
+20:20/0 = 0
+13:21/0 = 0
+14:21/0 = 0
+15:21/0 = 0
+16:21/0 = 0
+17:21/0 = 0
+18:21/0 = 0
+19:21/0 = 0
+20:21/0 = 0
+13:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+18:22/0 = 0
+19:22/0 = 0
+20:22/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ydmtv"]
+texture = ExtResource("7_6lcua")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+19:0/0 = 0
+20:0/0 = 0
+21:0/0 = 0
+22:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+19:1/0 = 0
+20:1/0 = 0
+21:1/0 = 0
+22:1/0 = 0
+23:1/0 = 0
+24:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+22:2/0 = 0
+23:2/0 = 0
+24:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+22:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+22:4/0 = 0
+23:4/0 = 0
+24:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+22:5/0 = 0
+23:5/0 = 0
+24:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+19:6/0 = 0
+20:6/0 = 0
+21:6/0 = 0
+22:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+17:7/0 = 0
+18:7/0 = 0
+19:7/0 = 0
+20:7/0 = 0
+21:7/0 = 0
+22:7/0 = 0
+23:7/0 = 0
+24:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+21:8/0 = 0
+22:8/0 = 0
+23:8/0 = 0
+24:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+21:9/0 = 0
+22:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+21:10/0 = 0
+22:10/0 = 0
+23:10/0 = 0
+24:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+17:11/0 = 0
+18:11/0 = 0
+19:11/0 = 0
+20:11/0 = 0
+21:11/0 = 0
+22:11/0 = 0
+23:11/0 = 0
+24:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+19:12/0 = 0
+20:12/0 = 0
+21:12/0 = 0
+22:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+17:13/0 = 0
+18:13/0 = 0
+19:13/0 = 0
+20:13/0 = 0
+21:13/0 = 0
+22:13/0 = 0
+23:13/0 = 0
+24:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+17:14/0 = 0
+18:14/0 = 0
+19:14/0 = 0
+20:14/0 = 0
+21:14/0 = 0
+22:14/0 = 0
+23:14/0 = 0
+24:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+18:15/0 = 0
+19:15/0 = 0
+20:15/0 = 0
+21:15/0 = 0
+22:15/0 = 0
+0:16/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+4:16/0 = 0
+5:16/0 = 0
+6:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+18:16/0 = 0
+19:16/0 = 0
+20:16/0 = 0
+21:16/0 = 0
+22:16/0 = 0
+0:17/0 = 0
+1:17/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+5:17/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+18:17/0 = 0
+19:17/0 = 0
+20:17/0 = 0
+21:17/0 = 0
+22:17/0 = 0
+0:18/0 = 0
+1:18/0 = 0
+2:18/0 = 0
+3:18/0 = 0
+4:18/0 = 0
+5:18/0 = 0
+6:18/0 = 0
+7:18/0 = 0
+8:18/0 = 0
+9:18/0 = 0
+15:18/0 = 0
+16:18/0 = 0
+17:18/0 = 0
+18:18/0 = 0
+19:18/0 = 0
+20:18/0 = 0
+21:18/0 = 0
+0:19/0 = 0
+1:19/0 = 0
+2:19/0 = 0
+3:19/0 = 0
+4:19/0 = 0
+5:19/0 = 0
+6:19/0 = 0
+7:19/0 = 0
+8:19/0 = 0
+9:19/0 = 0
+15:19/0 = 0
+16:19/0 = 0
+17:19/0 = 0
+18:19/0 = 0
+19:19/0 = 0
+20:19/0 = 0
+21:19/0 = 0
+22:19/0 = 0
+23:19/0 = 0
+24:19/0 = 0
+0:20/0 = 0
+1:20/0 = 0
+2:20/0 = 0
+3:20/0 = 0
+4:20/0 = 0
+5:20/0 = 0
+6:20/0 = 0
+7:20/0 = 0
+8:20/0 = 0
+9:20/0 = 0
+15:20/0 = 0
+16:20/0 = 0
+17:20/0 = 0
+18:20/0 = 0
+19:20/0 = 0
+20:20/0 = 0
+21:20/0 = 0
+22:20/0 = 0
+23:20/0 = 0
+24:20/0 = 0
+0:21/0 = 0
+1:21/0 = 0
+2:21/0 = 0
+3:21/0 = 0
+4:21/0 = 0
+5:21/0 = 0
+6:21/0 = 0
+7:21/0 = 0
+8:21/0 = 0
+9:21/0 = 0
+10:21/0 = 0
+11:21/0 = 0
+12:21/0 = 0
+13:21/0 = 0
+14:21/0 = 0
+15:21/0 = 0
+16:21/0 = 0
+17:21/0 = 0
+18:21/0 = 0
+19:21/0 = 0
+20:21/0 = 0
+0:22/0 = 0
+1:22/0 = 0
+2:22/0 = 0
+3:22/0 = 0
+4:22/0 = 0
+5:22/0 = 0
+6:22/0 = 0
+7:22/0 = 0
+8:22/0 = 0
+9:22/0 = 0
+10:22/0 = 0
+11:22/0 = 0
+12:22/0 = 0
+13:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+18:22/0 = 0
+19:22/0 = 0
+20:22/0 = 0
+21:22/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+19:23/0 = 0
+20:23/0 = 0
+21:23/0 = 0
+15:24/0 = 0
+16:24/0 = 0
+17:24/0 = 0
+18:24/0 = 0
+19:24/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_6wpy3"]
+sources/0 = SubResource("TileSetAtlasSource_p7ynl")
+sources/1 = SubResource("TileSetAtlasSource_h1xtr")
+sources/2 = SubResource("TileSetAtlasSource_ydmtv")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8tiwm"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(0, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x060t"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(51, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmjs6"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(102, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hlenx"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(153, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t45or"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(204, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxonj"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(255, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yv5q4"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(306, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ku5k"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(357, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gkh1f"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(408, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_viwdb"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(459, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1cbcl"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(510, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbsyi"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(561, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_42s0v"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(612, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5magj"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(663, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fwrnj"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(714, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfcvw"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(765, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fltp2"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(816, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ta5hp"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(867, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhha6"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(918, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3d3la"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(969, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_soraf"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1020, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4b5j6"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1071, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_biums"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1122, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8h2e"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1173, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b2dy7"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1224, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0gsfj"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1275, 0, 51, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_usa8d"]
+atlas = ExtResource("14_n4p3p")
+region = Rect2(1326, 0, 51, 85)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k6arb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8tiwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x060t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hmjs6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hlenx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t45or")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxonj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yv5q4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ku5k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gkh1f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_viwdb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1cbcl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lbsyi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_42s0v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5magj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fwrnj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfcvw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fltp2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ta5hp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhha6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3d3la")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_soraf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4b5j6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_biums")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t8h2e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2dy7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0gsfj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_usa8d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="EncuentroLobo" type="Node2D"]
+z_index = 6
+script = ExtResource("1_mfh7x")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+root_node = NodePath("../Mike")
+libraries = {
+"": SubResource("AnimationLibrary_m0c85")
+}
+autoplay = "Montaña Baja"
+
+[node name="Mike" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(180, 220)
+sprite_frames = SubResource("SpriteFrames_iq88w")
+animation = &"walk"
+autoplay = "walk"
+
+[node name="Lobo" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+position = Vector2(-36, 216)
+scale = Vector2(0.17, 0.17)
+sprite_frames = SubResource("SpriteFrames_rh81p")
+animation = &"run"
+autoplay = "run"
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+z_index = -1
+texture_filter = 1
+position = Vector2(0, -3)
+tile_map_data = PackedByteArray("AAD+/w4AAAABAAAAAAD+/w8AAAABAAEAAAD+/xAAAAABAAIAAAD//w4AAAACAAAAAAD//w8AAAACAAEAAAD//xAAAAACAAIAAAAAAA4AAAADAAAAAAAAAA8AAAADAAEAAAAAABAAAAADAAIAAAABAA4AAAABAAAAAAABAA8AAAABAAEAAAABABAAAAABAAIAAAACAA4AAAACAAAAAAACAA8AAAACAAEAAAACABAAAAACAAIAAAADAA4AAAADAAAAAAADAA8AAAADAAEAAAADABAAAAADAAIAAAAEAA4AAAABAAAAAAAEAA8AAAABAAEAAAAEABAAAAABAAIAAAAFAA4AAAACAAAAAAAFAA8AAAACAAEAAAAFABAAAAACAAIAAAAGABAAAAADAAIAAAAHAA4AAAABAAAAAAAHAA8AAAABAAEAAAAHABAAAAABAAIAAAAIAA4AAAACAAAAAAAIAA8AAAACAAEAAAAIABAAAAACAAIAAAAJAA4AAAADAAAAAAAJAA8AAAADAAEAAAAJABAAAAADAAIAAAAKAA4AAAABAAAAAAAKAA8AAAABAAEAAAAKABAAAAABAAIAAAALAA4AAAACAAAAAAALAA8AAAACAAEAAAALABAAAAACAAIAAAAMAA4AAAADAAAAAAAMAA8AAAADAAEAAAAMABAAAAADAAIAAAANAA4AAAABAAAAAAANAA8AAAABAAEAAAANABAAAAABAAIAAAAOAA4AAAACAAAAAAAOAA8AAAACAAEAAAAOABAAAAACAAIAAAAPAA4AAAADAAAAAAAPAA8AAAADAAEAAAAPABAAAAADAAIAAAAQAA4AAAABAAAAAAAQAA8AAAABAAEAAAAQABAAAAABAAIAAAARAA4AAAACAAAAAAARAA8AAAACAAEAAAARABAAAAACAAIAAAASAA4AAAADAAAAAAASAA8AAAADAAEAAAASABAAAAADAAIAAAATAA4AAAABAAAAAAATAA8AAAABAAEAAAATABAAAAABAAIAAAAUAA4AAAACAAAAAAAUAA8AAAACAAEAAAAUABAAAAACAAIAAAAVAA4AAAADAAAAAAAVAA8AAAADAAEAAAAVABAAAAADAAIAAAAWAA4AAAABAAAAAAAWAA8AAAABAAEAAAAWABAAAAABAAIAAAAXAA4AAAACAAAAAAAXAA8AAAACAAEAAAAXABAAAAACAAIAAAAYAA8AAAADAAEAAAAYABAAAAADAAIAAAAZAA4AAAABAAAAAAAZAA8AAAABAAEAAAAZABAAAAABAAIAAAAaAA4AAAACAAAAAAAaAA8AAAACAAEAAAAaABAAAAACAAIAAAAbAA4AAAADAAAAAAAbAA8AAAADAAEAAAAbABAAAAADAAIAAAAcAA4AAAABAAAAAAAcAA8AAAABAAEAAAAcABAAAAABAAIAAAAdAA4AAAACAAAAAAAdAA8AAAACAAEAAAAdABAAAAACAAIAAAAeAA4AAAADAAAAAAAeAA8AAAADAAEAAAAeABAAAAADAAIAAAAfAA4AAAABAAAAAAAfAA8AAAABAAEAAAAfABAAAAABAAIAAAAgAA4AAAACAAAAAAAgAA8AAAACAAEAAAAgABAAAAACAAIAAAAhAA4AAAADAAAAAAAhAA8AAAADAAEAAAAhABAAAAADAAIAAAD7/w4AAAABAAAAAAD7/w8AAAABAAEAAAD7/xAAAAABAAIAAAD8/w4AAAACAAAAAAD8/w8AAAACAAEAAAD8/xAAAAACAAIAAAD9/w4AAAADAAAAAAD9/w8AAAADAAEAAAD9/xAAAAADAAIAAAD//wIAAAADAAUAACAAAAIAAAACAAUAACABAAIAAAABAAUAACD//wEAAAADAAYAACAAAAEAAAACAAYAACABAAEAAAABAAYAACACAAIAAAACAAUAACADAAIAAAADAAUAACACAAEAAAACAAYAACADAAEAAAADAAYAACAEAAIAAAABAAUAACAFAAIAAAACAAUAACAGAAIAAAADAAUAACAEAAEAAAABAAYAACAFAAEAAAACAAYAACAGAAEAAAADAAYAACAHAAIAAAABAAUAACAIAAIAAAACAAUAACAJAAIAAAADAAUAACAHAAEAAAABAAYAACAIAAEAAAACAAYAACAJAAEAAAADAAYAACAKAAIAAAABAAUAACALAAIAAAACAAUAACAMAAIAAAADAAUAACAKAAEAAAABAAYAACALAAEAAAACAAYAACAMAAEAAAADAAYAACANAAIAAAABAAUAACAOAAIAAAACAAUAACAPAAIAAAADAAUAACANAAEAAAABAAYAACAOAAEAAAACAAYAACAPAAEAAAADAAYAACARAAIAAAACAAUAACAQAAEAAAABAAYAACARAAEAAAACAAYAACASAAEAAAADAAYAACATAAEAAAABAAYAACAUAAEAAAACAAYAACAVAAEAAAADAAYAACAWAAIAAAABAAUAACAXAAIAAAACAAUAACAYAAIAAAADAAUAACAWAAEAAAABAAYAACAXAAEAAAACAAYAACAYAAEAAAADAAYAACAZAAIAAAABAAUAACAaAAIAAAACAAUAACAbAAIAAAADAAUAACAZAAEAAAABAAYAACAaAAEAAAACAAYAACAbAAEAAAADAAYAACAcAAIAAAABAAUAACAdAAIAAAACAAUAACAeAAIAAAADAAUAACAcAAEAAAABAAYAACAdAAEAAAACAAYAACAeAAEAAAADAAYAACAfAAIAAAABAAUAACAgAAIAAAACAAUAACAhAAIAAAADAAUAACAfAAEAAAABAAYAACAgAAEAAAACAAYAACAhAAEAAAADAAYAACD9/wIAAAABAAUAACD+/wIAAAACAAUAACD9/wEAAAABAAYAACD+/wEAAAACAAYAACD8/wAAAAABAAcAACD9/wAAAAACAAcAACD+/wAAAAADAAcAACD//wAAAAABAAcAACAAAAAAAAACAAcAACABAAAAAAADAAcAACACAAAAAAABAAcAACADAAAAAAACAAcAACAEAAAAAAADAAcAACAFAAAAAAABAAcAACAGAAAAAAACAAcAACAHAAAAAAADAAcAACAIAAAAAAABAAcAACAJAAAAAAACAAcAACAKAAAAAAADAAcAACALAAAAAAABAAcAACAMAAAAAAACAAcAACANAAAAAAADAAcAACAOAAAAAAABAAcAACAPAAAAAAACAAcAACAQAAAAAAADAAcAACARAAAAAAABAAcAACASAAAAAAACAAcAACATAAAAAAADAAcAACAUAAAAAAABAAcAACAVAAAAAAACAAcAACAWAAAAAAADAAcAACAXAAAAAAABAAcAACAYAAAAAAACAAcAACAZAAAAAAADAAcAACAaAAAAAAABAAcAACAbAAAAAAACAAcAACAcAAAAAAADAAcAACAdAAAAAAABAAcAACAeAAAAAAACAAcAACAfAAAAAAADAAcAACAgAAAAAAABAAcAACAhAAAAAAACAAcAACAiAAAAAAADAAcAACD8////AAABAAcAACD9////AAACAAcAACD+////AAADAAcAACD/////AAABAAcAACAAAP//AAACAAcAACABAP//AAADAAcAACACAP//AAABAAcAACADAP//AAACAAcAACAEAP//AAADAAcAACAFAP//AAABAAcAACAGAP//AAACAAcAACAHAP//AAADAAcAACAIAP//AAABAAcAACAJAP//AAACAAcAACAKAP//AAADAAcAACALAP//AAABAAcAACAMAP//AAACAAcAACANAP//AAADAAcAACAOAP//AAABAAcAACAPAP//AAACAAcAACAQAP//AAADAAcAACARAP//AAABAAcAACASAP//AAACAAcAACATAP//AAADAAcAACAUAP//AAABAAcAACAVAP//AAACAAcAACAWAP//AAADAAcAACAXAP//AAABAAcAACAYAP//AAACAAcAACAZAP//AAADAAcAACAaAP//AAABAAcAACAbAP//AAACAAcAACAcAP//AAADAAcAACAdAP//AAABAAcAACAeAP//AAACAAcAACAfAP//AAADAAcAACAgAP//AAABAAcAACAhAP//AAACAAcAACAiAP//AAADAAcAACD7/xEAAAABAAIAAAD8/xEAAAACAAIAAAD9/xEAAAADAAIAAAD+/xEAAAABAAIAAAD//xEAAAACAAIAAAAAABEAAAADAAIAAAABABEAAAABAAIAAAACABEAAAACAAIAAAADABEAAAADAAIAAAAEABEAAAABAAIAAAAFABEAAAACAAIAAAAGABEAAAADAAIAAAAHABEAAAABAAIAAAAIABEAAAACAAIAAAAJABEAAAADAAIAAAAKABEAAAABAAIAAAALABEAAAACAAIAAAAMABEAAAADAAIAAAANABEAAAABAAIAAAAOABEAAAACAAIAAAAPABEAAAADAAIAAAAQABEAAAABAAIAAAARABEAAAACAAIAAAASABEAAAADAAIAAAATABEAAAABAAIAAAAUABEAAAACAAIAAAAVABEAAAADAAIAAAAWABEAAAABAAIAAAAXABEAAAACAAIAAAAYABEAAAADAAIAAAAZABEAAAABAAIAAAAaABEAAAACAAIAAAAbABEAAAADAAIAAAAcABEAAAABAAIAAAAdABEAAAACAAIAAAAeABEAAAADAAIAAAAfABEAAAABAAIAAAAgABEAAAACAAIAAAAhABEAAAADAAIAAAD7/xIAAAABAAIAAAD8/xIAAAACAAIAAAD9/xIAAAADAAIAAAD+/xIAAAABAAIAAAD//xIAAAACAAIAAAAAABIAAAADAAIAAAABABIAAAABAAIAAAACABIAAAACAAIAAAADABIAAAADAAIAAAAEABIAAAABAAIAAAAFABIAAAACAAIAAAAGABIAAAADAAIAAAAHABIAAAABAAIAAAAIABIAAAACAAIAAAAJABIAAAADAAIAAAAKABIAAAABAAIAAAALABIAAAACAAIAAAAMABIAAAADAAIAAAANABIAAAABAAIAAAAOABIAAAACAAIAAAAPABIAAAADAAIAAAAQABIAAAABAAIAAAARABIAAAACAAIAAAASABIAAAADAAIAAAATABIAAAABAAIAAAAUABIAAAACAAIAAAAVABIAAAADAAIAAAAZABIAAAABAAIAAAAaABIAAAACAAIAAAAbABIAAAADAAIAAAAWABIAAAABAAIAAAAXABIAAAACAAIAAAAYABIAAAADAAIAAAAcABIAAAABAAIAAAAdABIAAAACAAIAAAAeABIAAAADAAIAAAAfABIAAAABAAIAAAAgABIAAAACAAIAAAAhABIAAAADAAIAAAD8//7/AAABAAcAACD9//7/AAACAAcAACD+//7/AAADAAcAACD///7/AAABAAcAACAAAP7/AAACAAcAACABAP7/AAADAAcAACACAP7/AAABAAcAACADAP7/AAACAAcAACAEAP7/AAADAAcAACAFAP7/AAABAAcAACAGAP7/AAACAAcAACAHAP7/AAADAAcAACAIAP7/AAABAAcAACAJAP7/AAACAAcAACAKAP7/AAADAAcAACALAP7/AAABAAcAACAMAP7/AAACAAcAACANAP7/AAADAAcAACAOAP7/AAABAAcAACAPAP7/AAACAAcAACAQAP7/AAADAAcAACARAP7/AAABAAcAACASAP7/AAACAAcAACATAP7/AAADAAcAACAUAP7/AAABAAcAACAVAP7/AAACAAcAACAWAP7/AAADAAcAACAXAP7/AAABAAcAACAYAP7/AAACAAcAACAZAP7/AAADAAcAACAaAP7/AAABAAcAACAbAP7/AAACAAcAACAcAP7/AAADAAcAACAdAP7/AAABAAcAACAeAP7/AAACAAcAACAfAP7/AAADAAcAACAgAP7/AAABAAcAACAhAP7/AAACAAcAACAiAP7/AAADAAcAACD8//3/AAABAAcAACD9//3/AAACAAcAACD+//3/AAADAAcAACD///3/AAABAAcAACAAAP3/AAACAAcAACABAP3/AAADAAcAACACAP3/AAABAAcAACADAP3/AAACAAcAACAEAP3/AAADAAcAACAFAP3/AAABAAcAACAGAP3/AAACAAcAACAHAP3/AAADAAcAACAIAP3/AAABAAcAACAJAP3/AAACAAcAACAKAP3/AAADAAcAACALAP3/AAABAAcAACAMAP3/AAACAAcAACANAP3/AAADAAcAACAOAP3/AAABAAcAACAPAP3/AAACAAcAACAQAP3/AAADAAcAACARAP3/AAABAAcAACASAP3/AAACAAcAACATAP3/AAADAAcAACAUAP3/AAABAAcAACAVAP3/AAACAAcAACAWAP3/AAADAAcAACAXAP3/AAABAAcAACAYAP3/AAACAAcAACAZAP3/AAADAAcAACAaAP3/AAABAAcAACAbAP3/AAACAAcAACAcAP3/AAADAAcAACAdAP3/AAABAAcAACAeAP3/AAACAAcAACAfAP3/AAADAAcAACAgAP3/AAABAAcAACAhAP3/AAACAAcAACAiAP3/AAADAAcAACD8//z/AAABAAcAACD9//z/AAACAAcAACD+//z/AAADAAcAACD///z/AAABAAcAACAAAPz/AAACAAcAACABAPz/AAADAAcAACACAPz/AAABAAcAACADAPz/AAACAAcAACAEAPz/AAADAAcAACAFAPz/AAABAAcAACAGAPz/AAACAAcAACAHAPz/AAADAAcAACAIAPz/AAABAAcAACAJAPz/AAACAAcAACAKAPz/AAADAAcAACALAPz/AAABAAcAACAMAPz/AAACAAcAACANAPz/AAADAAcAACAOAPz/AAABAAcAACAPAPz/AAACAAcAACAQAPz/AAADAAcAACARAPz/AAABAAcAACASAPz/AAACAAcAACATAPz/AAADAAcAACAUAPz/AAABAAcAACAVAPz/AAACAAcAACAWAPz/AAADAAcAACAXAPz/AAABAAcAACAYAPz/AAACAAcAACAZAPz/AAADAAcAACAaAPz/AAABAAcAACAbAPz/AAACAAcAACAcAPz/AAADAAcAACAdAPz/AAABAAcAACAeAPz/AAACAAcAACAfAPz/AAADAAcAACAgAPz/AAABAAcAACAhAPz/AAACAAcAACAiAPz/AAADAAcAACAYAA4AAAADAAAAAAAGAA4AAAADAAAAAAAGAA8AAAADAAEAAAA=")
+tile_set = SubResource("TileSet_3hjma")
+
+[node name="TileMapLayer2" type="TileMapLayer" parent="."]
+z_index = -2
+position = Vector2(0, -3)
+tile_map_data = PackedByteArray("AAAAAAEAAAAFAAoAAAAAAAIAAAAGAAsAAAABAAEAAAAEAAoAAAABAAIAAAAHAAsAAAACAAEAAAAFAAoAAAACAAIAAAAHAAsAAAADAAEAAAAEAAoAAAADAAIAAAAHAAsAAAAEAAEAAAAFAAoAAAAEAAIAAAAHAAsAAAAFAAEAAAAEAAoAAAAFAAIAAAAHAAsAAAAGAAEAAAAFAAoAAAAGAAIAAAAHAAsAAAAHAAEAAAAEAAoAAAAHAAIAAAAHAAsAAAAIAAEAAAAFAAoAAAAIAAIAAAAHAAsAAAAJAAEAAAAEAAoAAAAJAAIAAAAHAAsAAAAKAAEAAAAFAAoAAAAKAAIAAAAHAAsAAAALAAEAAAAEAAoAAAALAAIAAAAHAAsAAAAMAAEAAAAFAAoAAAAMAAIAAAAHAAsAAAANAAEAAAAEAAoAAAANAAIAAAAHAAsAAAAOAAEAAAAFAAoAAAAOAAIAAAAHAAsAAAAPAAEAAAAEAAoAAAAPAAIAAAAHAAsAAAAQAAEAAAAFAAoAAAAQAAIAAAAHAAsAAAARAAEAAAAEAAoAAAARAAIAAAAHAAsAAAASAAEAAAAFAAoAAAASAAIAAAAHAAsAAAATAAEAAAAEAAoAAAATAAIAAAAHAAsAAAAUAAEAAAAFAAoAAAAUAAIAAAAHAAsAAAAVAAEAAAAEAAoAAAAVAAIAAAAHAAsAAAAWAAEAAAAFAAoAAAAWAAIAAAAHAAsAAAAXAAEAAAAEAAoAAAAXAAIAAAAHAAsAAAAYAAEAAAAFAAoAAAAYAAIAAAAHAAsAAAAZAAEAAAAEAAoAAAAZAAIAAAAHAAsAAAAaAAEAAAAFAAoAAAAaAAIAAAAHAAsAAAAbAAEAAAAEAAoAAAAbAAIAAAAHAAsAAAAcAAEAAAAFAAoAAAAcAAIAAAAHAAsAAAAdAAEAAAAEAAoAAAAdAAIAAAAHAAsAAAAeAAEAAAAFAAoAAAAeAAIAAAAIAAsAAAAfAAEAAAAEAAoAAAAgAAEAAAAFAAoAAAAhAAEAAAAEAAoAAAAiAAEAAAAFAAoAAAAdAA8AAAAEAAsAAAAdABAAAAAEAAsAAAAeAA8AAAAFAAsAAAAeABAAAAAFAAsAAAAbAA8AAAAEAAsAAAAbABAAAAAEAAsAAAAcAA8AAAAFAAsAAAAcABAAAAAFAAsAAAAZAA8AAAAEAAsAAAAZABAAAAAEAAsAAAAaAA8AAAAFAAsAAAAaABAAAAAFAAsAAAAXAA8AAAAEAAsAAAAXABAAAAAEAAsAAAAYAA8AAAAFAAsAAAAYABAAAAAFAAsAAAAVAA8AAAAEAAsAAAAVABAAAAAEAAsAAAAWAA8AAAAFAAsAAAAWABAAAAAFAAsAAAATAA8AAAAEAAsAAAATABAAAAAEAAsAAAAUAA8AAAAFAAsAAAAUABAAAAAFAAsAAAARAA8AAAAEAAsAAAARABAAAAAEAAsAAAASAA8AAAAFAAsAAAASABAAAAAFAAsAAAAPAA8AAAAEAAsAAAAPABAAAAAEAAsAAAAQAA8AAAAFAAsAAAAQABAAAAAFAAsAAAANAA8AAAAEAAsAAAANABAAAAAEAAsAAAAOAA8AAAAFAAsAAAAOABAAAAAFAAsAAAALAA8AAAAEAAsAAAALABAAAAAEAAsAAAAMAA8AAAAFAAsAAAAMABAAAAAFAAsAAAAJAA8AAAAEAAsAAAAJABAAAAAEAAsAAAAKAA8AAAAFAAsAAAAKABAAAAAFAAsAAAAHAA8AAAAEAAsAAAAHABAAAAAEAAsAAAAIAA8AAAAFAAsAAAAIABAAAAAFAAsAAAAFAA8AAAAEAAsAAAAFABAAAAAEAAsAAAAGABAAAAAFAAsAAAADAA8AAAAEAAsAAAADABAAAAAEAAsAAAAEAA8AAAAFAAsAAAAEABAAAAAFAAsAAAABAA8AAAAEAAsAAAABABAAAAAEAAsAAAACAA8AAAAFAAsAAAACABAAAAAFAAsAAAAAAA8AAAAFAAsAAAAAABAAAAAFAAsAAAAAAAQAAAAGAAwAAAAAAAMAAAAGAAsAAAABAAMAAAAHAAsAAAACAAMAAAAHAAsAAAADAAMAAAAHAAsAAAAEAAMAAAAHAAsAAAAFAAMAAAAHAAsAAAAGAAMAAAAHAAsAAAAHAAMAAAAHAAsAAAAIAAMAAAAHAAsAAAAJAAMAAAAHAAsAAAAKAAMAAAAHAAsAAAALAAMAAAAHAAsAAAAMAAMAAAAHAAsAAAANAAMAAAAHAAsAAAAOAAMAAAAHAAsAAAAPAAMAAAAHAAsAAAAQAAMAAAAHAAsAAAARAAMAAAAHAAsAAAASAAMAAAAHAAsAAAATAAMAAAAHAAsAAAAUAAMAAAAHAAsAAAAVAAMAAAAHAAsAAAAWAAMAAAAHAAsAAAAXAAMAAAAHAAsAAAAYAAMAAAAHAAsAAAAZAAMAAAAHAAsAAAAaAAMAAAAHAAsAAAAbAAMAAAAHAAsAAAAcAAMAAAAHAAsAAAAdAAMAAAAHAAsAAAAeAAMAAAAIAAsAAAAdAAQAAAAHAAwAAAAeAAQAAAAIAAwAAAAbAAQAAAAGAAoAAAAbAAUAAAAIAAsAAAAcAAQAAAAHAAwAAAAZAAQAAAAHAAsAAAAZAAUAAAAHAAsAAAAaAAQAAAAHAAsAAAAaAAUAAAAHAAsAAAAXAAQAAAAHAAsAAAAXAAUAAAAHAAsAAAAYAAQAAAAHAAsAAAAYAAUAAAAHAAsAAAAVAAQAAAAHAAsAAAAVAAUAAAAHAAsAAAAWAAQAAAAHAAsAAAAWAAUAAAAHAAsAAAATAAQAAAAHAAsAAAATAAUAAAAHAAsAAAAUAAQAAAAHAAsAAAAUAAUAAAAHAAsAAAARAAQAAAAGAAwAADARAAUAAAAGAAsAAAASAAQAAAAHAAsAAAASAAUAAAAHAAsAAAAPAAQAAAAHAAwAAAAQAAQAAAAHAAwAAAANAAQAAAAHAAwAAAAOAAQAAAAHAAwAAAALAAQAAAAHAAwAAAAMAAQAAAAHAAwAAAAJAAQAAAAHAAwAAAAKAAQAAAAHAAwAAAAHAAQAAAAHAAwAAAAIAAQAAAAHAAwAAAAFAAQAAAAHAAwAAAAGAAQAAAAHAAwAAAADAAQAAAAHAAwAAAAEAAQAAAAHAAwAAAABAAQAAAAHAAwAAAACAAQAAAAHAAwAAAACAAcAAAAHAAoAAAADAAcAAAAHAAoAAAAEAAcAAAAHAAoAAAAFAAcAAAAHAAoAAAAGAAcAAAAHAAoAAAAHAAcAAAAHAAoAAAAIAAcAAAAIAAoAAAAMAAcAAAAFAAsAAAASAAYAAAAHAAsAAAASAAcAAAAHAAsAAAATAAYAAAAHAAsAAAATAAcAAAAHAAsAAAAUAAYAAAAHAAsAAAAUAAcAAAAHAAsAAAAVAAYAAAAHAAsAAAAVAAcAAAAHAAsAAAAWAAYAAAAHAAsAAAAWAAcAAAAHAAsAAAAXAAYAAAAHAAsAAAAXAAcAAAAHAAsAAAAYAAYAAAAHAAsAAAAYAAcAAAAHAAsAAAAZAAYAAAAHAAsAAAAZAAcAAAAHAAsAAAAaAAYAAAAHAAsAAAAaAAcAAAAHAAsAAAAbAAYAAAAIAAsAAAAbAAcAAAAIAAsAAAAbAAgAAAAIAAwAAAAZAAgAAAAHAAwAAAAaAAgAAAAHAAwAAAAXAAgAAAAHAAwAAAAYAAgAAAAHAAwAAAAVAAgAAAAHAAwAAAAWAAgAAAAHAAwAAAATAAgAAAAHAAwAAAAUAAgAAAAHAAwAAAARAAgAAAAGAAwAAAASAAgAAAAHAAwAAAANAAkAAAAEAAsAAAAMAAkAAAAFAAsAAAAHAAgAAAAHAAsAAAAHAAkAAAAHAAsAAAAIAAgAAAAIAAsAAAAIAAkAAAAIAAsAAAAFAAgAAAAHAAsAAAAFAAkAAAAHAAsAAAAGAAgAAAAHAAsAAAAGAAkAAAAHAAsAAAADAAgAAAAHAAsAAAADAAkAAAAEAAsAAAAEAAgAAAAHAAsAAAAEAAkAAAAHAAsAAAABAAgAAAAGAAsAAAABAAkAAAAGAAsAAAACAAgAAAAHAAsAAAACAAkAAAAHAAsAAAAAAAsAAAAGAAoAAAABAAoAAAAGAAsAAAABAAsAAAAIAAwAAAACAAoAAAAHAAsAAAACAAsAAAAFAAsAAAADAAoAAAAHAAsAAAADAAsAAAAHAAsAAAAEAAoAAAAHAAsAAAAEAAsAAAAHAAsAAAAFAAoAAAAHAAsAAAAFAAsAAAAHAAsAAAAGAAoAAAAHAAsAAAAGAAsAAAAHAAsAAAAHAAoAAAAHAAsAAAAHAAsAAAAHAAsAAAAIAAoAAAAIAAsAAAAIAAsAAAAIAAsAAAAbAA0AAAAHAAsAAAAcAA0AAAAIAAsAAAAZAA0AAAAHAAsAAAAaAA0AAAAHAAsAAAAXAA0AAAAHAAsAAAAYAA0AAAAHAAsAAAAVAA0AAAAHAAoAAAAWAA0AAAAHAAsAAAATAA0AAAAHAAoAAAAUAA0AAAAHAAoAAAARAA0AAAAHAAoAAAASAA0AAAAHAAoAAAAPAA0AAAAHAAoAAAAQAA0AAAAHAAoAAAAOAA0AAAAGAAoAAAALAAwAAAAEAAoAAAAMAAwAAAAFAAoAAAAHAAwAAAAHAAsAAAAHAA0AAAAHAAsAAAAIAAwAAAAIAAsAAAAIAA0AAAAIAAsAAAAFAAwAAAAHAAsAAAAFAA0AAAAHAAsAAAADAAwAAAAHAAsAAAADAA0AAAAEAAsAAAAEAAwAAAAHAAsAAAAEAA0AAAAHAAsAAAABAAwAAAAHAAsAAAABAA0AAAAHAAsAAAACAAwAAAAHAAsAAAACAA0AAAAFAAsAAAAAAAwAAAAGAAsAAAAAAA0AAAAGAAsAAAAAAA4AAAAGAAsAAAABAA4AAAAHAAsAAAACAA4AAAAHAAsAAAADAA4AAAAHAAsAAAAEAA4AAAAHAAsAAAAFAA4AAAAHAAsAAAAHAA4AAAAHAAsAAAAIAA4AAAAIAAsAAAANAA4AAAAGAAoAAAAOAA4AAAAFAAoAAAAPAA4AAAAHAAsAAAAQAA4AAAAHAAsAAAARAA4AAAAHAAsAAAASAA4AAAAHAAsAAAATAA4AAAAHAAsAAAAUAA4AAAAHAAsAAAAVAA4AAAAHAAsAAAAWAA4AAAAHAAsAAAAXAA4AAAAHAAsAAAAYAA4AAAAHAAsAAAAZAA4AAAAHAAsAAAAaAA4AAAAHAAsAAAAbAA4AAAAHAAsAAAAcAA4AAAAIAAsAAAABAAcAAAAGAAoAAAARAAcAAAAGAAsAAAAVAAwAAAAGAAoAAAAWAAwAAAAHAAoAAAAXAAwAAAAHAAoAAAAYAAwAAAAHAAoAAAAZAAwAAAAHAAoAAAAaAAwAAAAHAAoAAAAbAAwAAAAHAAoAAAAcAAwAAAAIAAoAAAARAAYAAAAGAAsAAAAGAAwAAAAHAAsAAAAGAA0AAAAHAAsAAAAGAA4AAAAHAAsAAAAGAA8AAAAFAAsAAAA=")
+tile_set = SubResource("TileSet_vpqym")
+
+[node name="Path2D" type="Path2D" parent="."]
+curve = SubResource("Curve2D_3yima")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
+position = Vector2(248, 124)
+rotation = 3.14159
+
+[node name="CameraEscena" type="Camera2D" parent="Path2D/PathFollow2D"]
+limit_bottom = 250
+
+[node name="Howl" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_jhriw")
+volume_db = 0.594
+
+[node name="Steps" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("9_mgkus")
+
+[node name="Steps2" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("10_2lo5t")
+
+[node name="Musica" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("11_w4lqp")
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_6wpy3")
+format = 2
+layer_0/tile_data = PackedInt32Array(917522, 1048578, 17)
+layer_1/name = "Layer1"
+layer_1/z_index = -3
+layer_1/tile_data = PackedInt32Array(917528, 458752, 29, 917529, 524288, 29, 786458, 589824, 27, 917530, 1114114, 11, 786459, 655360, 27, 851995, 1179650, 10, 917531, 1179650, 11, 851996, 1245186, 10, 917532, 1245186, 11, 262161, 458754, 11, 196625, 458754, 11, 262171, 458754, 11, 196635, 458754, 11, 917511, 1114114, 11, 917512, 1179650, 11, 786441, 1245186, 9, 917513, 1245186, 11, 786442, 1310722, 9, 917514, 1310722, 11, 786443, 1376258, 9, 917515, 1376258, 11, 786444, 1441794, 9, 917516, 1441794, 11, 917517, 1507330, 11, 917518, 1572866, 11, 786460, 1245186, 9, 786461, 1310722, 9, 851997, 1310722, 10, 917533, 1310722, 11, 786462, 1376258, 9, 851998, 1376258, 10, 917534, 1376258, 11, 786463, 1441794, 9, 851999, 1441794, 10, 917535, 1441794, 11, 852000, 1507330, 10, 917536, 1507330, 11, 852001, 1572866, 10, 917537, 1572866, 11, 2, 2, 10, 65538, 2, 11, 3, 65538, 10, 65539, 65538, 11, 917520, 1048578, 17, 393246, 983041, 9, 393245, 917505, 9, 458782, 983041, 10, 458781, 917505, 10, 524318, 983041, 11, 524317, 458754, 1073741845, 589854, 524290, 1073741846, 589853, 524290, 1073741845, 655390, 589826, 1073741846, 655389, 589826, 1073741845, 131083, 851969, 7, 196619, 851969, 8, 262155, 851969, 9, 327691, 851969, 10, 131084, 917505, 7, 196620, 917505, 8, 262156, 917505, 9, 327692, 917505, 10, 13, 983041, 5, 65549, 983041, 6, 131085, 983041, 7, 196621, 983041, 8, 262157, 983041, 9, 327693, 983041, 10, 393229, 983041, 11, 14, 1048577, 5, 65550, 1048577, 6, 131086, 1048577, 7, 196622, 1048577, 8, 262158, 1048577, 9, 327694, 1048577, 10, 393230, 1048577, 11, 15, 1114113, 5, 65551, 1114113, 6, 131087, 1114113, 7, 196623, 1114113, 8, 262159, 1114113, 9, 327695, 1114113, 10, 393231, 1114113, 11, 16, 1179649, 5, 65552, 1179649, 6, 131088, 1179649, 7, 196624, 1179649, 8, 262160, 1179649, 9, 327696, 1179649, 10, 393232, 1179649, 11, 131089, 1245185, 7, 327697, 1245185, 10, 131090, 1310721, 7, 196626, 458754, 11, 262162, 1310721, 9, 327698, 1310721, 10, 131069, 983041, 5, 131070, 1048577, 5, 131071, 1114113, 5, 65536, 1179649, 5, 131072, 1179649, 6, 196608, 1179649, 7, 262144, 1179649, 8, 327680, 1179649, 9, 393216, 1179649, 10, 458752, 1179649, 11, 196609, 1245185, 7, 262145, 1245185, 8, 327681, 1245185, 9, 393217, 1245185, 10, 196610, 1310721, 7, 262146, 1310721, 8, 327682, 1310721, 9, 393218, 1310721, 10, 262172, 851969, 7, 327708, 851969, 8, 393244, 851969, 9, 458780, 851969, 10, 262173, 917505, 7, 327709, 917505, 8, 131102, 983041, 5, 196638, 983041, 6, 262174, 983041, 7, 327710, 983041, 8, 131103, 1048577, 5, 524319, 1048577, 11, 131104, 1114113, 5, 131105, 1179649, 5, 851994, 1114114, 10, 851993, 524288, 28, 851992, 458752, 28, 786456, 458752, 27, 786457, 524288, 27, 851991, 393216, 28, 917527, 393216, 29, 851982, 1572866, 10, 851981, 1507330, 10, 851980, 1441794, 10, 851979, 1376258, 10, 851978, 1310722, 10, 851977, 1245186, 10, 851976, 1179650, 10, 851975, 1114114, 10)
+
+[node name="Arboles" type="Node" parent="."]
+
+[node name="Arbol" type="AnimatedSprite2D" parent="Arboles"]
+z_index = 4
+position = Vector2(55, 153)
+scale = Vector2(1.72059, 1.86719)
+sprite_frames = SubResource("SpriteFrames_k6arb")
+frame_progress = 0.0953614
+
+[node name="Arbol2" type="AnimatedSprite2D" parent="Arboles"]
+z_index = 4
+position = Vector2(55, 153)
+scale = Vector2(1.72059, 1.86719)
+sprite_frames = SubResource("SpriteFrames_k6arb")
+
+[node name="Arbol3" type="AnimatedSprite2D" parent="Arboles"]
+z_index = 4
+position = Vector2(197, 153)
+scale = Vector2(1.72059, 1.86719)
+sprite_frames = SubResource("SpriteFrames_k6arb")
+
+[node name="Arbol4" type="AnimatedSprite2D" parent="Arboles"]
+z_index = 4
+position = Vector2(341, 153)
+scale = Vector2(1.72059, 1.86719)
+sprite_frames = SubResource("SpriteFrames_k6arb")
+
+[node name="Arbol5" type="AnimatedSprite2D" parent="Arboles"]
+z_index = 4
+position = Vector2(499, 153)
+scale = Vector2(1.72059, 1.86719)
+sprite_frames = SubResource("SpriteFrames_k6arb")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+position = Vector2(1, 152)
+
+[node name="Sprite2D7" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(247, -22)
+scale = Vector2(1.3151, 1.23148)
+texture = ExtResource("16_xpleq")
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(248, 15)
+scale = Vector2(1.3151, 1.23148)
+texture = ExtResource("16_xpleq")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(249, -1.49999)
+scale = Vector2(1.30208, 1.36574)
+texture = ExtResource("17_wa3rc")
+
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(250.5, 19)
+scale = Vector2(1.30469, 1.17593)
+texture = ExtResource("18_r6557")
+
+[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(249, 19)
+scale = Vector2(1.30208, 1.17593)
+texture = ExtResource("19_gemn6")
+
+[node name="Sprite2D5" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(250, 19.5)
+scale = Vector2(1.30729, 1.18056)
+texture = ExtResource("20_2ygby")
+
+[node name="Sprite2D6" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
+position = Vector2(249, 19)
+scale = Vector2(1.30208, 1.17593)
+texture = ExtResource("21_33ind")

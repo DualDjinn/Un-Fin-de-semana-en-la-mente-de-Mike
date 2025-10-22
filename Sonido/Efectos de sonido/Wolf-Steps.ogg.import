@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cqieqna7xxdkk"
+path="res://.godot/imported/Wolf-Steps.ogg-74992bef0615a8ee28f585b4e852f0ba.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sonido/Efectos de sonido/Wolf-Steps.ogg"
+dest_files=["res://.godot/imported/Wolf-Steps.ogg-74992bef0615a8ee28f585b4e852f0ba.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
